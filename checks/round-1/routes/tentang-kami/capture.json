@@ -1,0 +1,3125 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 2
+    },
+    "lang": "id",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://fonts.googleapis.com/css2"
+    ],
+    "images": [],
+    "inline_scripts": 0,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://api.fontshare.com/v2/css"
+      },
+      {
+        "bytes": 1118,
+        "type": "link",
+        "url": "https://fonts.googleapis.com/css2"
+      },
+      {
+        "bytes": 5284,
+        "type": "script",
+        "url": "http://127.0.0.1:55821/assets/tentangKami-ytqs2yPZ.js"
+      },
+      {
+        "bytes": 181169,
+        "type": "other",
+        "url": "http://127.0.0.1:55821/assets/SiteChrome-Dt3aXwEy.js"
+      },
+      {
+        "bytes": 638,
+        "type": "other",
+        "url": "http://127.0.0.1:55821/assets/arrow-right-CyixQNHX.js"
+      },
+      {
+        "bytes": 639,
+        "type": "other",
+        "url": "http://127.0.0.1:55821/assets/arrow-up-right-D28ClTQF.js"
+      },
+      {
+        "bytes": 30999,
+        "type": "link",
+        "url": "http://127.0.0.1:55821/assets/SiteChrome-CA1_lHQW.css"
+      },
+      {
+        "bytes": 309,
+        "type": "other",
+        "url": "http://127.0.0.1:55821/favicon.ico"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:55821/assets/tentangKami-ytqs2yPZ.js"
+    ],
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700,800&display=swap",
+      "https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap",
+      "http://127.0.0.1:55821/assets/SiteChrome-CA1_lHQW.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 640,
+      "query": "max-width 640px"
+    },
+    {
+      "count": 1,
+      "px": 960,
+      "query": "max-width 960px"
+    },
+    {
+      "count": 1,
+      "px": 1180,
+      "query": "max-width 1180px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 16,
+        "value": "#ffffff"
+      },
+      {
+        "count": 14,
+        "value": "#f6f3ec"
+      },
+      {
+        "count": 10,
+        "value": "#1b1f12"
+      },
+      {
+        "count": 9,
+        "value": "#dfad06"
+      },
+      {
+        "count": 2,
+        "value": "#e4ed64"
+      },
+      {
+        "count": 1,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 1,
+        "value": "#d4a506"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#101720"
+      },
+      {
+        "count": 1,
+        "value": "#1e2226d9"
+      },
+      {
+        "count": 1,
+        "value": "#22c15e"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#000000",
+      "--background": "#ffffff",
+      "--background-light": "#f6f3ec",
+      "--background-soft": "#fbfbfa",
+      "--border": "#e0e0e0",
+      "--border-subtle": "rgba(0, 0, 0, .08)",
+      "--container-main": "1320px",
+      "--container-narrow": "873px",
+      "--container-wide": "1420px",
+      "--danger": "#dc2626",
+      "--danger-bg": "#fef2f2",
+      "--dark": "#000000",
+      "--dark-olive": "#1b1f12",
+      "--dark-surface": "#14170f",
+      "--ease": "cubic-bezier(.22, 1, .36, 1)",
+      "--font-display": "\"Switzer\", \"Inter\", sans-serif",
+      "--font-sans": "\"Switzer\", \"Inter\", HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "--font-serif": "\"Cinzel\", Georgia, serif",
+      "--gold": "#dfad06",
+      "--gold-deep": "#d4a506",
+      "--gold-warm": "#d9ac12",
+      "--gutter": "18px",
+      "--primary": "#e4ed64",
+      "--primary-hover": "#cdd55a",
+      "--radius-full": "9999px",
+      "--radius-lg": "30px",
+      "--radius-md": "20px",
+      "--radius-pill": "80px",
+      "--radius-section-bottom": "0 0 50px 50px",
+      "--radius-section-top": "50px 50px 0 0",
+      "--radius-sm": "5px",
+      "--shadow-card": "0 10px 35px rgba(0, 0, 0, .05)",
+      "--shadow-card-hover": "0 18px 45px rgba(0, 0, 0, .1)",
+      "--shadow-float": "0 10px 28px rgba(34, 193, 94, .35)",
+      "--shadow-header": "0 0 50px rgba(0, 0, 0, .1)",
+      "--success": "#15803d",
+      "--success-bg": "#f0fdf4",
+      "--surface-tint": "rgba(0, 0, 0, .03)",
+      "--text": "#4b4b4b",
+      "--text-dark": "#000000",
+      "--text-light": "#8a8a8a",
+      "--whatsapp": "#22c15e",
+      "--whatsapp-hover": "#1ca850",
+      "--white": "#ffffff",
+      "--white-muted": "rgba(255, 255, 255, .72)"
+    },
+    "font_faces": [
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Switzer",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "800"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 24,
+        "value": "14px"
+      },
+      {
+        "count": 17,
+        "value": "15px"
+      },
+      {
+        "count": 9,
+        "value": "24px"
+      },
+      {
+        "count": 9,
+        "value": "11px"
+      },
+      {
+        "count": 9,
+        "value": "22px"
+      },
+      {
+        "count": 5,
+        "value": "13px"
+      },
+      {
+        "count": 5,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "86.4px"
+      },
+      {
+        "count": 1,
+        "value": "19px"
+      },
+      {
+        "count": 1,
+        "value": "45.6px"
+      },
+      {
+        "count": 1,
+        "value": "41.6px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 53,
+        "value": "700"
+      },
+      {
+        "count": 27,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 76,
+        "value": "Switzer, Inter, HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      {
+        "count": 15,
+        "value": "Switzer, Inter, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 4,
+        "value": "1320px"
+      },
+      {
+        "count": 1,
+        "value": "1390px"
+      },
+      {
+        "count": 1,
+        "value": "680px"
+      },
+      {
+        "count": 1,
+        "value": "520px"
+      },
+      {
+        "count": 1,
+        "value": "340px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 20,
+        "value": "50%"
+      },
+      {
+        "count": 15,
+        "value": "80px"
+      },
+      {
+        "count": 13,
+        "value": "30px"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "50px 50px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "0px 0px 60px 60px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, 0.05) 0px 4px 12px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.1) 0px 0px 50px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(34, 193, 94, 0.35) 0px 10px 28px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 37,
+        "value": "28px"
+      },
+      {
+        "count": 29,
+        "value": "16px"
+      },
+      {
+        "count": 23,
+        "value": "24px"
+      },
+      {
+        "count": 20,
+        "value": "12px"
+      },
+      {
+        "count": 20,
+        "value": "8px"
+      },
+      {
+        "count": 19,
+        "value": "10px"
+      },
+      {
+        "count": 18,
+        "value": "6px"
+      },
+      {
+        "count": 14,
+        "value": "30px"
+      },
+      {
+        "count": 10,
+        "value": "20px"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "26px"
+      },
+      {
+        "count": 6,
+        "value": "34px"
+      },
+      {
+        "count": 3,
+        "value": "4px"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "56px"
+      },
+      {
+        "count": 2,
+        "value": "72px"
+      },
+      {
+        "count": 2,
+        "value": "96px"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "150px"
+      },
+      {
+        "count": 1,
+        "value": "88px"
+      },
+      {
+        "count": 1,
+        "value": "76px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 25,
+        "value": "#000000"
+      },
+      {
+        "count": 15,
+        "value": "#4b4b4b"
+      },
+      {
+        "count": 14,
+        "value": "#e4ed64"
+      },
+      {
+        "count": 11,
+        "value": "#ffffffd1"
+      },
+      {
+        "count": 9,
+        "value": "#8a8a8a"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff"
+      },
+      {
+        "count": 4,
+        "value": "#ffffffbf"
+      },
+      {
+        "count": 3,
+        "value": "#ffffffcc"
+      },
+      {
+        "count": 3,
+        "value": "#ffffffa6"
+      },
+      {
+        "count": 1,
+        "value": "#d4a506"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffc7"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Tentang Kami"
+    },
+    {
+      "level": 2,
+      "text": "Tim di Balik Setiap Proyek"
+    },
+    {
+      "level": 3,
+      "text": "Nadhrin M."
+    },
+    {
+      "level": 3,
+      "text": "Izmha N."
+    },
+    {
+      "level": 3,
+      "text": "Ashma N."
+    },
+    {
+      "level": 3,
+      "text": "Fadhli I."
+    },
+    {
+      "level": 3,
+      "text": "Adinda P."
+    },
+    {
+      "level": 3,
+      "text": "Toga M."
+    },
+    {
+      "level": 3,
+      "text": "Ayu L."
+    },
+    {
+      "level": 3,
+      "text": "Hapizd A."
+    },
+    {
+      "level": 3,
+      "text": "Salsabyla M."
+    },
+    {
+      "level": 2,
+      "text": "Tanpa drama, hasil sesuai ekspektasi"
+    },
+    {
+      "level": 3,
+      "text": "MAIN MENU"
+    },
+    {
+      "level": 3,
+      "text": "LAYANAN"
+    },
+    {
+      "level": 3,
+      "text": "HUBUNGI KAMI"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": [
+      {
+        "status": 404,
+        "type": "Other",
+        "url": "http://127.0.0.1:55821/favicon.ico"
+      }
+    ]
+  },
+  "lang": "id",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1390,
+            "pad": [
+              26,
+              18
+            ],
+            "w": 1377,
+            "x": 24
+          },
+          "h": 69,
+          "pad": [
+            0,
+            24,
+            0,
+            24
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 309
+        },
+        {
+          "gap": 24,
+          "h": 35,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 529,
+          "y": 326
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1320,
+            "x": 53
+          },
+          "h": 2403,
+          "heading": "Tentang Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1320,
+            "x": 53
+          },
+          "h": 410,
+          "heading": "Tentang Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1320,
+            "x": 53
+          },
+          "h": 922,
+          "pad": [
+            76,
+            0,
+            90,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 1425,
+          "y": 362
+        },
+        {
+          "background": "#f6f3ec",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1320,
+            "x": 53
+          },
+          "h": 1119,
+          "heading": "Tim di Balik Setiap Proyek",
+          "pad": [
+            96,
+            0,
+            96,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 1425,
+          "y": 1284
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Nadhrin M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1525
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Izmha N.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1525
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Ashma N.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1525
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Fadhli I.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1740
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Adinda P.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1740
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Toga M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1740
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Ayu L.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1956
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Hapizd A.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1956
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Salsabyla M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 403,
+          "y": 1956
+        },
+        {
+          "background": "#101720",
+          "h": 1002,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "footer",
+          "w": 1425,
+          "y": 2443
+        }
+      ],
+      "page_h": 3446,
+      "page_w": 1425,
+      "type": {
+        "body": 19,
+        "h1": 86,
+        "h2": 46,
+        "h3": 22
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1390,
+            "pad": [
+              26,
+              18
+            ],
+            "w": 705,
+            "x": 24
+          },
+          "h": 68,
+          "pad": [
+            0,
+            24,
+            0,
+            24
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 753,
+          "y": 1079
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 3542,
+          "heading": "Tentang Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "main",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 410,
+          "heading": "Tentang Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 1580,
+          "pad": [
+            76,
+            0,
+            90,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 753,
+          "y": 362
+        },
+        {
+          "background": "#f6f3ec",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 1599,
+          "heading": "Tim di Balik Setiap Proyek",
+          "pad": [
+            96,
+            0,
+            96,
+            0
+          ],
+          "per_row": 4,
+          "tag": "section",
+          "w": 753,
+          "y": 1942
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Nadhrin M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2167
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Izmha N.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2167
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Ashma N.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2383
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Fadhli I.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2383
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Adinda P.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2598
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Toga M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2598
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Ayu L.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2813
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Hapizd A.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 2813
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Salsabyla M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 334,
+          "y": 3029
+        },
+        {
+          "background": "#101720",
+          "h": 1186,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 753,
+          "y": 3582
+        }
+      ],
+      "page_h": 4767,
+      "page_w": 753,
+      "type": {
+        "body": 19,
+        "h1": 46,
+        "h2": 32,
+        "h3": 22
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1390,
+            "pad": [
+              18,
+              12
+            ],
+            "w": 366,
+            "x": 12
+          },
+          "h": 64,
+          "pad": [
+            0,
+            12,
+            0,
+            12
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 390,
+          "y": 1885
+        },
+        {
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              18,
+              18
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 4950,
+          "heading": "Tentang Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              18,
+              18
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 410,
+          "heading": "Tentang Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              18,
+              18
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 1959,
+          "pad": [
+            52,
+            0,
+            90,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 362
+        },
+        {
+          "background": "#f6f3ec",
+          "column": {
+            "max_w": 1320,
+            "pad": [
+              18,
+              18
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 2629,
+          "heading": "Tim di Balik Setiap Proyek",
+          "pad": [
+            64,
+            0,
+            64,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 2321
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Nadhrin M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 2551
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Izmha N.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 2766
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Ashma N.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 2982
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Fadhli I.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 3197
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Adinda P.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 3412
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Toga M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 3628
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Ayu L.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 3843
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Hapizd A.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 4059
+        },
+        {
+          "background": "#f6f3ec",
+          "gap": 16,
+          "h": 189,
+          "heading": "Salsabyla M.",
+          "pad": [
+            28,
+            28,
+            28,
+            28
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 354,
+          "y": 4274
+        },
+        {
+          "background": "#101720",
+          "h": 1691,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 390,
+          "y": 4990
+        }
+      ],
+      "page_h": 6681,
+      "page_w": 390,
+      "type": {
+        "body": 19,
+        "h1": 42,
+        "h2": 32,
+        "h3": 22
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:55821/",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "href": "http://127.0.0.1:55821/",
+      "text": "Beranda"
+    },
+    {
+      "href": "http://127.0.0.1:55821/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "http://127.0.0.1:55821/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "http://127.0.0.1:55821/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "http://127.0.0.1:55821/admin/",
+      "text": "Admin"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi.",
+      "text": "085888888"
+    },
+    {
+      "href": "http://127.0.0.1:55821/",
+      "text": "Home"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "Jadwalkan Konsultasi"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20mendapatkan%20konsultasi%20gratis.",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "href": "http://127.0.0.1:55821/",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "href": "http://127.0.0.1:55821/",
+      "text": "Beranda"
+    },
+    {
+      "href": "http://127.0.0.1:55821/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "http://127.0.0.1:55821/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "http://127.0.0.1:55821/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "http://127.0.0.1:55821/admin/",
+      "text": "Panel Admin"
+    },
+    {
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "text": "Bangun Rumah"
+    },
+    {
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "text": "Design Arsitek"
+    },
+    {
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "text": "Renovasi Rumah"
+    },
+    {
+      "href": "http://127.0.0.1:55821/portofolio/",
+      "text": "Portofolio Proyek"
+    },
+    {
+      "href": "http://127.0.0.1:55821/#kalkulator",
+      "text": "Kalkulator Harga"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "085888888"
+    },
+    {
+      "href": "http://127.0.0.1:55821/faq/",
+      "text": "Kebijakan & Ketentuan"
+    },
+    {
+      "href": "http://127.0.0.1:55821/admin/",
+      "text": "Kelola Proyek (Admin)"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "Konsultasi Via WhatsApp"
+    }
+  ],
+  "meta": {
+    "description": "Kenali lebih dekat MAZID KONTRAKTOR, mitra konstruksi rumah, desain arsitek, dan renovasi bangunan yang terpercaya.",
+    "icons": [],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "box": {
+        "h": 69,
+        "w": 1425,
+        "x": 0,
+        "y": 479
+      },
+      "class": "site-header",
+      "color": "#4b4b4b",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 130,
+        "x": 50,
+        "y": 495
+      },
+      "class": "brand-link",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:55821/",
+      "tag": "a",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 38,
+        "x": 50,
+        "y": 495
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 529,
+        "x": 233,
+        "y": 496
+      },
+      "class": "header-nav",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 55,
+        "x": 233,
+        "y": 496
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:55821/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 89,
+        "x": 312,
+        "y": 496
+      },
+      "class": "nav-link active",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:55821/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 91,
+        "x": 425,
+        "y": 496
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 62,
+        "x": 540,
+        "y": 496
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:55821/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 27,
+        "x": 626,
+        "y": 496
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:55821/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 35,
+        "w": 85,
+        "x": 677,
+        "y": 496
+      },
+      "class": "nav-link nav-link-admin",
+      "color": "#000000",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:55821/admin/",
+      "tag": "a",
+      "text": "Admin"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 690,
+        "y": 507
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "13px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 45,
+        "w": 137,
+        "x": 1246,
+        "y": 491
+      },
+      "class": "phone-pill",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "font": "14px 600",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi.",
+      "tag": "a",
+      "text": "085888888"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1267,
+        "y": 507
+      },
+      "color": "#4b4b4b",
+      "depth": 7,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 2403,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#4b4b4b",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "background": "#1b1f12",
+      "box": {
+        "h": 410,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "page-hero",
+      "color": "#ffffff",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 410,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 88,
+        "w": 1260,
+        "x": 83,
+        "y": 195
+      },
+      "class": "page-hero-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "86.4px 700",
+      "tag": "h1",
+      "text": "Tentang Kami"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 1260,
+        "x": 83,
+        "y": 299
+      },
+      "class": "breadcrumb",
+      "color": "#ffffffcc",
+      "depth": 7,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 38,
+        "x": 83,
+        "y": 299
+      },
+      "color": "#ffffffcc",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:55821/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 922,
+        "w": 1425,
+        "x": 0,
+        "y": 362
+      },
+      "class": "rounded-sheet",
+      "color": "#4b4b4b",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 440,
+        "w": 587,
+        "x": 83,
+        "y": 438
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 88,
+        "w": 617,
+        "x": 726,
+        "y": 513
+      },
+      "class": "intro-lead",
+      "color": "#000000",
+      "depth": 8,
+      "font": "19px 600",
+      "tag": "p",
+      "text": "MAZID KONTRAKTOR adalah perusahaan yang bergerak di bidang perencanaan arsitektur, pelaksanaan konstruksi bangunan, serta desain interior dan eksterior hunian maupun komersial."
+    },
+    {
+      "box": {
+        "h": 84,
+        "w": 617,
+        "x": 726,
+        "y": 621
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Kami menyediakan layanan menyeluruh dalam merancang dan membangun ruang yang fungsional, estetis, dan tahan lama. Mengutamakan transparansi anggaran serta ketelitian teknis sejak perencanaan awal hing"
+    },
+    {
+      "box": {
+        "h": 56,
+        "w": 617,
+        "x": 726,
+        "y": 725
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Hubungi layanan konsultasi kami di 085888888 untuk mendiskusikan rencana pembangunan rumah impian atau renovasi properti Anda."
+    },
+    {
+      "background": "#d4a506",
+      "box": {
+        "h": 54,
+        "w": 241,
+        "x": 726,
+        "y": 801
+      },
+      "class": "btn-gold",
+      "color": "#000000",
+      "depth": 8,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "Jadwalkan Konsultasi"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 931,
+        "y": 819
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 22,
+        "x": 127,
+        "y": 998
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 74,
+        "w": 342,
+        "x": 114,
+        "y": 1085
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Menjadi mitra kontraktor pilihan utama yang dikenal karena ketepatan mutu, kejujuran anggaran, dan kenyamanan proses."
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 22,
+        "x": 555,
+        "y": 998
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 74,
+        "w": 342,
+        "x": 542,
+        "y": 1085
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Menghadirkan desain cerdas dan pelaksanaan konstruksi berstandar tinggi dengan pengawasan terintegrasi setiap pekan."
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 22,
+        "x": 983,
+        "y": 998
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 74,
+        "w": 342,
+        "x": 970,
+        "y": 1085
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Memberikan perlindungan SPK resmi, laporan progres transparan, serta masa garansi pemeliharaan pasca serah terima."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 1119,
+        "w": 1425,
+        "x": 0,
+        "y": 1284
+      },
+      "class": "section-cream",
+      "color": "#4b4b4b",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 52,
+        "w": 1260,
+        "x": 83,
+        "y": 1428
+      },
+      "class": "section-heading",
+      "color": "#000000",
+      "depth": 6,
+      "font": "45.6px 700",
+      "tag": "h2",
+      "text": "Tim di Balik Setiap Proyek"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 83,
+        "y": 1525
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 438,
+        "y": 1555
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 112,
+        "y": 1660
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Nadhrin M."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 511,
+        "y": 1525
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 866,
+        "y": 1555
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 540,
+        "y": 1660
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Izmha N."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 940,
+        "y": 1525
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 1295,
+        "y": 1555
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 969,
+        "y": 1660
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Ashma N."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 83,
+        "y": 1740
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 438,
+        "y": 1771
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 112,
+        "y": 1875
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Fadhli I."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 511,
+        "y": 1740
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 866,
+        "y": 1771
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 540,
+        "y": 1875
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Adinda P."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 940,
+        "y": 1740
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 1295,
+        "y": 1771
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 969,
+        "y": 1875
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Toga M."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 83,
+        "y": 1956
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 438,
+        "y": 1986
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 112,
+        "y": 2091
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Ayu L."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 511,
+        "y": 1956
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 866,
+        "y": 1986
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 540,
+        "y": 2091
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Hapizd A."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 189,
+        "w": 403,
+        "x": 940,
+        "y": 1956
+      },
+      "class": "team-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 17,
+        "w": 17,
+        "x": 1295,
+        "y": 1986
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 345,
+        "x": 969,
+        "y": 2091
+      },
+      "class": "team-name",
+      "color": "#000000",
+      "depth": 9,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Salsabyla M."
+    },
+    {
+      "background": "#101720",
+      "box": {
+        "h": 1002,
+        "w": 1425,
+        "x": 0,
+        "y": 2443
+      },
+      "class": "site-footer",
+      "color": "#ffffff",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 1002,
+        "w": 1425,
+        "x": 0,
+        "y": 2443
+      },
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#1e2226d9",
+      "box": {
+        "h": 170,
+        "w": 170,
+        "x": 628,
+        "y": 2587
+      },
+      "class": "footer-circle-cta",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "16px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20mendapatkan%20konsultasi%20gratis.",
+      "tag": "a",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "box": {
+        "h": 96,
+        "w": 680,
+        "x": 373,
+        "y": 2785
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "41.6px 700",
+      "tag": "h2",
+      "text": "Tanpa drama, hasil sesuai ekspektasi"
+    },
+    {
+      "box": {
+        "h": 53,
+        "w": 520,
+        "x": 453,
+        "y": 2891
+      },
+      "color": "#ffffffc7",
+      "depth": 7,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Kami menawarkan transparansi penuh agar rumah impian Anda selesai tepat waktu bersama MAZID KONTRAKTOR."
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 136,
+        "x": 83,
+        "y": 3065
+      },
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "16px 400",
+      "href": "http://127.0.0.1:55821/",
+      "tag": "a",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 44,
+        "x": 83,
+        "y": 3065
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 102,
+        "w": 340,
+        "x": 83,
+        "y": 3132
+      },
+      "color": "#ffffffbf",
+      "depth": 8,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Mitra konstruksi tepercaya yang berdedikasi mewujudkan hunian, renovasi, dan bangunan komersial berkualitas tinggi bagi keluarga Indonesia."
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 228,
+        "x": 522,
+        "y": 3065
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 8,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "MAIN MENU"
+    },
+    {
+      "box": {
+        "h": 211,
+        "w": 228,
+        "x": 522,
+        "y": 3099
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 8,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 58,
+        "x": 522,
+        "y": 3103
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 93,
+        "x": 522,
+        "y": 3139
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 96,
+        "x": 522,
+        "y": 3176
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 64,
+        "x": 522,
+        "y": 3213
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 29,
+        "x": 522,
+        "y": 3250
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 84,
+        "x": 522,
+        "y": 3286
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/admin/",
+      "tag": "a",
+      "text": "Panel Admin"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 228,
+        "x": 790,
+        "y": 3065
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 8,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "LAYANAN"
+    },
+    {
+      "box": {
+        "h": 174,
+        "w": 228,
+        "x": 790,
+        "y": 3099
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 8,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 103,
+        "x": 790,
+        "y": 3103
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "tag": "a",
+      "text": "Bangun Rumah"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 98,
+        "x": 790,
+        "y": 3139
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "tag": "a",
+      "text": "Design Arsitek"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 113,
+        "x": 790,
+        "y": 3176
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/layanan-kami/",
+      "tag": "a",
+      "text": "Renovasi Rumah"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 114,
+        "x": 790,
+        "y": 3213
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/portofolio/",
+      "tag": "a",
+      "text": "Portofolio Proyek"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 790,
+        "y": 3250
+      },
+      "color": "#ffffffd1",
+      "depth": 10,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:55821/#kalkulator",
+      "tag": "a",
+      "text": "Kalkulator Harga"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 285,
+        "x": 1058,
+        "y": 3065
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 8,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "HUBUNGI KAMI"
+    },
+    {
+      "box": {
+        "h": 127,
+        "w": 285,
+        "x": 1058,
+        "y": 3099
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 8,
+      "display": "flex",
+      "flex": "column",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 101,
+        "x": 1058,
+        "y": 3099
+      },
+      "color": "#e4ed64",
+      "depth": 10,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "085888888"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1058,
+        "y": 3104
+      },
+      "color": "#e4ed64",
+      "depth": 11,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1058,
+        "y": 3140
+      },
+      "color": "#ffffffbf",
+      "depth": 10,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1058,
+        "y": 3173
+      },
+      "color": "#ffffffbf",
+      "depth": 10,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1058,
+        "y": 3206
+      },
+      "color": "#ffffffbf",
+      "depth": 10,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 295,
+        "x": 83,
+        "y": 3382
+      },
+      "color": "#ffffffa6",
+      "depth": 7,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "© 2026 MAZID KONTRAKTOR. All Rights Reserved."
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 132,
+        "x": 1064,
+        "y": 3382
+      },
+      "color": "#ffffffa6",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:55821/faq/",
+      "tag": "a",
+      "text": "Kebijakan & Ketentuan"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 128,
+        "x": 1214,
+        "y": 3382
+      },
+      "color": "#ffffffa6",
+      "depth": 8,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:55821/admin/",
+      "tag": "a",
+      "text": "Kelola Proyek (Admin)"
+    },
+    {
+      "background": "#22c15e",
+      "box": {
+        "h": 49,
+        "w": 239,
+        "x": 1162,
+        "y": 1284
+      },
+      "class": "whatsapp-float",
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "14px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "Konsultasi Via WhatsApp"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 19,
+        "x": 1184,
+        "y": 1299
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "14px 700",
+      "tag": "svg"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 3446,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "MAZID KONTRAKTOR Beranda Tentang Kami Layanan Kami Portofolio FAQ Admin Layanan Konsultasi: 085888888 Tentang Kami Home • Tentang Kami MAZID KONTRAKTOR MAZID KONTRAKTOR adalah perusahaan yang bergerak di bidang perencanaan arsitektur, pelaksanaan konstruksi bangunan, serta desain interior dan eksterior hunian maupun komersial. Kami menyediakan layanan menyeluruh dalam merancang dan membangun ruang yang fungsional, estetis, dan tahan lama. Mengutamakan transparansi anggaran serta ketelitian teknis sejak perencanaan awal hingga serah terima kunci. Hubungi layanan konsultasi kami di 085888888 untuk mendiskusikan rencana pembangunan rumah impian atau renovasi properti Anda. Jadwalkan Konsultasi Visi Kami Menjadi mitra kontraktor pilihan utama yang dikenal karena ketepatan mutu, kejujuran anggaran, dan kenyamanan proses. Misi Kami Menghadirkan desain cerdas dan pelaksanaan konstruksi berstandar tinggi dengan pengawasan terintegrasi setiap pekan. Komitmen Garansi Memberikan perlindungan SPK resmi, laporan progres transparan, serta masa garansi pemeliharaan pasca serah terima. TIM PROFESIONAL Tim di Balik Setiap Proyek NM PLAN ARCHITECT MANAGER Nadhrin M. IN QUANTITY SURVEYOR MANAGER Izmha N. AN HEAD OF ARCHITECT Ashma N. FI PLAN ARCHITECT Fadhli I. AP PROJECT MANAGER Adinda P. TM SENIOR QUANTITY SURVEYOR Toga M. AL ACCOUNTING COORDINATOR Ayu L. HA SITE SURVEYOR Hapizd A. SM CLIENT CONSULTATION LEAD Salsabyla M. MORTAR UTAMA BAJA RINGAN SNI GRANIT TILE CAT EKSTERIOR PIPA & SANITARI KABEL & PANEL KUSEN ALUMINIUM BETON READYMIX Dapatkan Konsultasi Gratis Tanpa drama, hasil sesuai ekspektasi Kami menawarkan transparansi penuh agar rumah impian Anda selesai tepat waktu bersama MAZID KONTRAKTOR. MAZID KONTRAKTOR Mitra konstruksi tepercaya yang berdedikasi mewujudkan hunian, renovasi, dan bangunan komersial berkualitas tinggi bagi keluarga Indonesia. MAIN MENU Beranda Tentang Kami Layanan Kami Portofolio FAQ Panel Admin LAYANAN Bangun Rumah Design Arsitek Renovasi Rumah Portofolio Proyek Kalkulator Harga HUBUNGI KAMI 085888888 halo@mazidkontraktor.id Jabodetabek & Bandung, Indonesia Senin – Sabtu, 08.00 – 17.00 WIB © 2026 MAZID KONTRAKTOR. All Rights Reserved. Kebijakan & Ketentuan Kelola Proyek (Admin) Konsultasi Via WhatsApp",
+  "title": "Tentang Kami — MAZID KONTRAKTOR",
+  "unreadable_stylesheets": 2,
+  "url": "http://127.0.0.1:55821/tentang-kami/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

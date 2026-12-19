@@ -1,0 +1,65 @@
+{
+  "id": "ev_a258aaf3a4e7a222f48d571a6a35057bf0dec3a5a6a01fa196ac6b0022f7166a",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:62793/portofolio/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:62793/portofolio/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.109",
+    "dialogs": [],
+    "facts": {
+      "elements": 594,
+      "forms": 0,
+      "height": 5503,
+      "images": 0,
+      "lang": "id",
+      "links": 27,
+      "ready": "complete",
+      "title": "Portofolio Proyek — MAZID KONTRAKTOR",
+      "url": "http://127.0.0.1:62793/portofolio/",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Portofolio Proyek — MAZID KONTRAKTOR",
+    "url": "http://127.0.0.1:62793/portofolio/"
+  },
+  "summary": "Opened http://127.0.0.1:62793/portofolio/: \"Portofolio Proyek — MAZID KONTRAKTOR\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:62793/portofolio/"
+    }
+  ],
+  "links": []
+}

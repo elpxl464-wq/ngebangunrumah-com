@@ -1,0 +1,716 @@
+{
+  "id": "ev_e13e4f1ec45e53ff20e307d055cee2ba0885465b15c05f82a94a0ef321e84e4a",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:53721/layanan-kami/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": false,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 1,
+      "headings": 16,
+      "images": 0,
+      "links": 29,
+      "outline": 123
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 20,
+          "value": "#ffffff"
+        },
+        {
+          "count": 9,
+          "value": "#f6f3ec"
+        },
+        {
+          "count": 8,
+          "value": "#e4ed64"
+        },
+        {
+          "count": 4,
+          "value": "#d4a506"
+        },
+        {
+          "count": 4,
+          "value": "#000000"
+        },
+        {
+          "count": 2,
+          "value": "#1b1f12"
+        },
+        {
+          "count": 1,
+          "value": "#e0e0e0"
+        },
+        {
+          "count": 1,
+          "value": "#101720"
+        },
+        {
+          "count": 1,
+          "value": "#1e2226d9"
+        },
+        {
+          "count": 1,
+          "value": "#22c15e"
+        }
+      ],
+      "css_variables": {
+        "--accent": "#000000",
+        "--background": "#ffffff",
+        "--background-light": "#f6f3ec",
+        "--background-soft": "#fbfbfa",
+        "--border": "#e0e0e0",
+        "--border-subtle": "rgba(0, 0, 0, .08)",
+        "--container-main": "1730px",
+        "--container-narrow": "1290px",
+        "--container-wide": "1730px",
+        "--danger": "#dc2626",
+        "--danger-bg": "#fef2f2",
+        "--dark": "#000000",
+        "--dark-olive": "#1b1f12",
+        "--dark-surface": "#14170f",
+        "--ease": "cubic-bezier(.22, 1, .36, 1)",
+        "--font-display": "\"Switzer\", \"Inter\", sans-serif",
+        "--font-sans": "\"Switzer\", \"Inter\", HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "--font-serif": "\"Cinzel\", Georgia, serif",
+        "--gold": "#dfad06",
+        "--gold-deep": "#d4a506",
+        "--gold-warm": "#d9ac12",
+        "--gutter": "20px",
+        "--primary": "#e4ed64",
+        "--primary-hover": "#cdd55a",
+        "--radius-full": "9999px",
+        "--radius-lg": "30px",
+        "--radius-md": "20px",
+        "--radius-pill": "80px",
+        "--radius-section-bottom": "0 0 50px 50px",
+        "--radius-section-top": "50px 50px 0 0",
+        "--radius-sm": "5px",
+        "--shadow-card": "0 10px 35px rgba(0, 0, 0, .05)",
+        "--shadow-card-hover": "0 18px 45px rgba(0, 0, 0, .1)",
+        "--shadow-float": "0 10px 28px rgba(34, 193, 94, .35)",
+        "--shadow-header": "0 0 50px rgba(0, 0, 0, .1)",
+        "--success": "#15803d",
+        "--success-bg": "#f0fdf4",
+        "--surface-tint": "rgba(0, 0, 0, .03)",
+        "--text": "#4b4b4b",
+        "--text-dark": "#000000",
+        "--text-light": "#8a8a8a",
+        "--whatsapp": "#22c15e",
+        "--whatsapp-hover": "#1ca850",
+        "--white": "#ffffff",
+        "--white-muted": "rgba(255, 255, 255, .72)"
+      },
+      "font_faces": [
+        {
+          "family": "Switzer",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Switzer",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Switzer",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Switzer",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Switzer",
+          "status": "loaded",
+          "style": "normal",
+          "weight": "800"
+        },
+        {
+          "family": "Cinzel",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Cinzel",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Cinzel",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Cinzel",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "400"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "500"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "600"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        },
+        {
+          "family": "Inter",
+          "status": "unloaded",
+          "style": "normal",
+          "weight": "700"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 36,
+          "value": "14px"
+        },
+        {
+          "count": 20,
+          "value": "15px"
+        },
+        {
+          "count": 15,
+          "value": "13px"
+        },
+        {
+          "count": 7,
+          "value": "12px"
+        },
+        {
+          "count": 7,
+          "value": "16px"
+        },
+        {
+          "count": 5,
+          "value": "20px"
+        },
+        {
+          "count": 3,
+          "value": "40px"
+        },
+        {
+          "count": 3,
+          "value": "25px"
+        },
+        {
+          "count": 2,
+          "value": "17px"
+        },
+        {
+          "count": 2,
+          "value": "10px"
+        },
+        {
+          "count": 2,
+          "value": "18px"
+        },
+        {
+          "count": 1,
+          "value": "90px"
+        },
+        {
+          "count": 1,
+          "value": "33.6px"
+        },
+        {
+          "count": 1,
+          "value": "41.6px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 47,
+          "value": "700"
+        },
+        {
+          "count": 45,
+          "value": "400"
+        },
+        {
+          "count": 11,
+          "value": "600"
+        },
+        {
+          "count": 2,
+          "value": "800"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 89,
+          "value": "Switzer, Inter, HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+        },
+        {
+          "count": 16,
+          "value": "Switzer, Inter, sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 6,
+          "value": "1730px"
+        },
+        {
+          "count": 2,
+          "value": "680px"
+        },
+        {
+          "count": 1,
+          "value": "720px"
+        },
+        {
+          "count": 1,
+          "value": "520px"
+        },
+        {
+          "count": 1,
+          "value": "340px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 11,
+          "value": "80px"
+        },
+        {
+          "count": 10,
+          "value": "50%"
+        },
+        {
+          "count": 9,
+          "value": "30px"
+        },
+        {
+          "count": 9,
+          "value": "14px"
+        },
+        {
+          "count": 3,
+          "value": "0px 0px 0px 24px"
+        },
+        {
+          "count": 1,
+          "value": "50px 50px 0px 0px"
+        },
+        {
+          "count": 1,
+          "value": "50px"
+        },
+        {
+          "count": 1,
+          "value": "20px"
+        },
+        {
+          "count": 1,
+          "value": "0px 0px 60px 60px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 1,
+          "value": "rgba(0, 0, 0, 0.1) 0px 0px 50px 0px"
+        },
+        {
+          "count": 1,
+          "value": "rgba(34, 193, 94, 0.35) 0px 10px 28px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 58,
+          "value": "8px"
+        },
+        {
+          "count": 40,
+          "value": "16px"
+        },
+        {
+          "count": 39,
+          "value": "6px"
+        },
+        {
+          "count": 34,
+          "value": "10px"
+        },
+        {
+          "count": 30,
+          "value": "12px"
+        },
+        {
+          "count": 24,
+          "value": "14px"
+        },
+        {
+          "count": 23,
+          "value": "28px"
+        },
+        {
+          "count": 13,
+          "value": "30px"
+        },
+        {
+          "count": 12,
+          "value": "22px"
+        },
+        {
+          "count": 11,
+          "value": "20px"
+        },
+        {
+          "count": 8,
+          "value": "26px"
+        },
+        {
+          "count": 8,
+          "value": "24px"
+        },
+        {
+          "count": 7,
+          "value": "15px"
+        },
+        {
+          "count": 6,
+          "value": "100px"
+        },
+        {
+          "count": 6,
+          "value": "32px"
+        },
+        {
+          "count": 5,
+          "value": "48px"
+        },
+        {
+          "count": 5,
+          "value": "18px"
+        },
+        {
+          "count": 4,
+          "value": "36px"
+        },
+        {
+          "count": 3,
+          "value": "4px"
+        },
+        {
+          "count": 2,
+          "value": "42px"
+        },
+        {
+          "count": 2,
+          "value": "40px"
+        },
+        {
+          "count": 2,
+          "value": "13px"
+        },
+        {
+          "count": 1,
+          "value": "150px"
+        },
+        {
+          "count": 1,
+          "value": "96px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 55,
+          "value": "#000000"
+        },
+        {
+          "count": 17,
+          "value": "#ffffff99"
+        },
+        {
+          "count": 10,
+          "value": "#4b4b4b"
+        },
+        {
+          "count": 6,
+          "value": "#ffffff"
+        },
+        {
+          "count": 6,
+          "value": "#e4ed64"
+        },
+        {
+          "count": 4,
+          "value": "#ffffffbf"
+        },
+        {
+          "count": 3,
+          "value": "#1b1f12"
+        },
+        {
+          "count": 1,
+          "value": "#d4a506"
+        },
+        {
+          "count": 1,
+          "value": "#8a8a8a"
+        },
+        {
+          "count": 1,
+          "value": "#ffffffb8"
+        },
+        {
+          "count": 1,
+          "value": "#ffffffc7"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\User\\Documents\\Craft Anything\\ngebangunrumah-com\\checks\\round-5\\routes/layanan-kami",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 4066,
+        "sha256": "f321fdb24b26cbdbfad76639f46f0de14f73f281ea62fe490c41c5e938e2bc17",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 5946,
+        "sha256": "c5053824cdb52d8edf1e3de61a4534439152c126112bfa0ee17198d211b2fccb",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 8169,
+        "sha256": "2b4b7ec27bbbecfbb19f8b16981a390b573b00b8e50ccea87d79f9e91f438c39",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Layanan Kami — MAZID KONTRAKTOR",
+    "url": "http://127.0.0.1:53721/layanan-kami/"
+  },
+  "summary": "Captured http://127.0.0.1:53721/layanan-kami/: 3 screenshot(s), 123 outline items, 16 headings, 0 images, 29 links, 1 forms → C:\\Users\\User\\Documents\\Craft Anything\\ngebangunrumah-com\\checks\\round-5\\routes/layanan-kami.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "cross_origin_css",
+      "message": "CSS custom properties and breakpoints from cross-origin stylesheets can't be read."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:53721/layanan-kami/"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\User\\Documents\\Craft Anything\\ngebangunrumah-com\\checks\\round-5\\routes/layanan-kami"
+    }
+  ],
+  "links": []
+}

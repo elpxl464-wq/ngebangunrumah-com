@@ -1,0 +1,45 @@
+{
+  "id": "ev_7deaa43c0e76b03fa997c58a3118c27680e001dd1cf569f97ee98312cffff1bd",
+  "subject": {
+    "kind": "website",
+    "name": "https://ngebangunrumah.com/jasa-kontraktor-rumah/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 4,
+    "width": 1440
+  },
+  "result": {
+    "folder": "C:\\Users\\User\\Documents\\Craft Anything\\ngebangunrumah-com\\capture\\states",
+    "found": 0,
+    "states": [],
+    "url": "https://ngebangunrumah.com/jasa-kontraktor-rumah/"
+  },
+  "summary": "https://ngebangunrumah.com/jasa-kontraktor-rumah/ has no menus, pop-ups, tabs or collapsed sections to open.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://ngebangunrumah.com/jasa-kontraktor-rumah/"
+    }
+  ],
+  "links": []
+}

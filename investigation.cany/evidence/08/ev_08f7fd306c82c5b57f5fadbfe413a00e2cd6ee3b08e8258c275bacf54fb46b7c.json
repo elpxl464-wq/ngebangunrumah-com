@@ -1,0 +1,65 @@
+{
+  "id": "ev_08f7fd306c82c5b57f5fadbfe413a00e2cd6ee3b08e8258c275bacf54fb46b7c",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:53721/layanan-kami/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:53721/layanan-kami/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.109",
+    "dialogs": [],
+    "facts": {
+      "elements": 572,
+      "forms": 1,
+      "height": 4066,
+      "images": 0,
+      "lang": "id",
+      "links": 29,
+      "ready": "complete",
+      "title": "Layanan Kami — MAZID KONTRAKTOR",
+      "url": "http://127.0.0.1:53721/layanan-kami/",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Layanan Kami — MAZID KONTRAKTOR",
+    "url": "http://127.0.0.1:53721/layanan-kami/"
+  },
+  "summary": "Opened http://127.0.0.1:53721/layanan-kami/: \"Layanan Kami — MAZID KONTRAKTOR\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:53721/layanan-kami/"
+    }
+  ],
+  "links": []
+}

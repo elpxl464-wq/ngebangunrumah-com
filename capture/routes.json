@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/tentang-kami/",
+    "slug": "tentang-kami",
+    "url": "https://ngebangunrumah.com/tentang-kami/"
+  },
+  {
+    "path": "/layanan-kami/",
+    "slug": "layanan-kami",
+    "url": "https://ngebangunrumah.com/layanan-kami/"
+  },
+  {
+    "path": "/portofolio/",
+    "slug": "portofolio",
+    "url": "https://ngebangunrumah.com/portofolio/"
+  },
+  {
+    "path": "/faq/",
+    "slug": "faq",
+    "url": "https://ngebangunrumah.com/faq/"
+  }
+]

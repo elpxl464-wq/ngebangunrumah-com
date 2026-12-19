@@ -1,0 +1,2386 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 3
+    },
+    "lang": "id",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://fonts.googleapis.com/css2"
+    ],
+    "images": [],
+    "inline_scripts": 0,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://api.fontshare.com/v2/css"
+      },
+      {
+        "bytes": 1118,
+        "type": "link",
+        "url": "https://fonts.googleapis.com/css2"
+      },
+      {
+        "bytes": 2689,
+        "type": "script",
+        "url": "http://127.0.0.1:49514/assets/faq-mzfY4BaM.js"
+      },
+      {
+        "bytes": 181089,
+        "type": "other",
+        "url": "http://127.0.0.1:49514/assets/SiteChrome-bBEEKX3v.js"
+      },
+      {
+        "bytes": 638,
+        "type": "other",
+        "url": "http://127.0.0.1:49514/assets/arrow-right-WG2V5iuo.js"
+      },
+      {
+        "bytes": 31461,
+        "type": "link",
+        "url": "http://127.0.0.1:49514/assets/SiteChrome-rrgfJCr6.css"
+      },
+      {
+        "bytes": 712,
+        "type": "other",
+        "url": "http://127.0.0.1:49514/favicon.svg"
+      },
+      {
+        "bytes": 896,
+        "type": "other",
+        "url": "http://127.0.0.1:49514/favicon.ico"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:49514/assets/faq-mzfY4BaM.js"
+    ],
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700,800&display=swap",
+      "https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap",
+      "http://127.0.0.1:49514/assets/SiteChrome-rrgfJCr6.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 640,
+      "query": "max-width 640px"
+    },
+    {
+      "count": 1,
+      "px": 960,
+      "query": "max-width 960px"
+    },
+    {
+      "count": 1,
+      "px": 1180,
+      "query": "max-width 1180px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 10,
+        "value": "#000000"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#f6f3ec"
+      },
+      {
+        "count": 1,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 1,
+        "value": "#1b1f12"
+      },
+      {
+        "count": 1,
+        "value": "#e4ed64"
+      },
+      {
+        "count": 1,
+        "value": "#00000005"
+      },
+      {
+        "count": 1,
+        "value": "#d4a506"
+      },
+      {
+        "count": 1,
+        "value": "#101720"
+      },
+      {
+        "count": 1,
+        "value": "#1e2226d9"
+      },
+      {
+        "count": 1,
+        "value": "#22c15e"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#000000",
+      "--background": "#ffffff",
+      "--background-light": "#f6f3ec",
+      "--background-soft": "#fbfbfa",
+      "--border": "#e0e0e0",
+      "--border-subtle": "rgba(0, 0, 0, .08)",
+      "--container-main": "1730px",
+      "--container-narrow": "1290px",
+      "--container-wide": "1730px",
+      "--danger": "#dc2626",
+      "--danger-bg": "#fef2f2",
+      "--dark": "#000000",
+      "--dark-olive": "#1b1f12",
+      "--dark-surface": "#14170f",
+      "--ease": "cubic-bezier(.22, 1, .36, 1)",
+      "--font-display": "\"Switzer\", \"Inter\", sans-serif",
+      "--font-sans": "\"Switzer\", \"Inter\", HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "--font-serif": "\"Cinzel\", Georgia, serif",
+      "--gold": "#dfad06",
+      "--gold-deep": "#d4a506",
+      "--gold-warm": "#d9ac12",
+      "--gutter": "20px",
+      "--primary": "#e4ed64",
+      "--primary-hover": "#cdd55a",
+      "--radius-full": "9999px",
+      "--radius-lg": "30px",
+      "--radius-md": "20px",
+      "--radius-pill": "80px",
+      "--radius-section-bottom": "0 0 50px 50px",
+      "--radius-section-top": "50px 50px 0 0",
+      "--radius-sm": "5px",
+      "--shadow-card": "0 10px 35px rgba(0, 0, 0, .05)",
+      "--shadow-card-hover": "0 18px 45px rgba(0, 0, 0, .1)",
+      "--shadow-float": "0 10px 28px rgba(34, 193, 94, .35)",
+      "--shadow-header": "0 0 50px rgba(0, 0, 0, .1)",
+      "--success": "#15803d",
+      "--success-bg": "#f0fdf4",
+      "--surface-tint": "rgba(0, 0, 0, .03)",
+      "--text": "#4b4b4b",
+      "--text-dark": "#000000",
+      "--text-light": "#8a8a8a",
+      "--whatsapp": "#22c15e",
+      "--whatsapp-hover": "#1ca850",
+      "--white": "#ffffff",
+      "--white-muted": "rgba(255, 255, 255, .72)"
+    },
+    "font_faces": [
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Switzer",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "800"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "14px"
+      },
+      {
+        "count": 16,
+        "value": "15px"
+      },
+      {
+        "count": 11,
+        "value": "17px"
+      },
+      {
+        "count": 5,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "90px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "41.6px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "400"
+      },
+      {
+        "count": 24,
+        "value": "700"
+      },
+      {
+        "count": 8,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 52,
+        "value": "Switzer, Inter, HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      {
+        "count": 7,
+        "value": "Switzer, Inter, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 3,
+        "value": "1730px"
+      },
+      {
+        "count": 2,
+        "value": "1290px"
+      },
+      {
+        "count": 2,
+        "value": "680px"
+      },
+      {
+        "count": 1,
+        "value": "1140px"
+      },
+      {
+        "count": 1,
+        "value": "520px"
+      },
+      {
+        "count": 1,
+        "value": "340px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 9,
+        "value": "6px"
+      },
+      {
+        "count": 9,
+        "value": "4px"
+      },
+      {
+        "count": 6,
+        "value": "80px"
+      },
+      {
+        "count": 2,
+        "value": "50%"
+      },
+      {
+        "count": 1,
+        "value": "50px 50px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "0px 0px 60px 60px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.1) 0px 0px 50px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(34, 193, 94, 0.35) 0px 10px 28px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 23,
+        "value": "18px"
+      },
+      {
+        "count": 22,
+        "value": "24px"
+      },
+      {
+        "count": 22,
+        "value": "16px"
+      },
+      {
+        "count": 19,
+        "value": "10px"
+      },
+      {
+        "count": 17,
+        "value": "6px"
+      },
+      {
+        "count": 17,
+        "value": "8px"
+      },
+      {
+        "count": 13,
+        "value": "20px"
+      },
+      {
+        "count": 9,
+        "value": "30px"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "26px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "100px"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "150px"
+      },
+      {
+        "count": 1,
+        "value": "96px"
+      },
+      {
+        "count": 1,
+        "value": "-50px"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      },
+      {
+        "count": 1,
+        "value": "84px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 17,
+        "value": "#ffffff99"
+      },
+      {
+        "count": 14,
+        "value": "#ffffff"
+      },
+      {
+        "count": 12,
+        "value": "#000000"
+      },
+      {
+        "count": 5,
+        "value": "#e4ed64"
+      },
+      {
+        "count": 4,
+        "value": "#4b4b4b"
+      },
+      {
+        "count": 4,
+        "value": "#ffffffbf"
+      },
+      {
+        "count": 1,
+        "value": "#d4a506"
+      },
+      {
+        "count": 1,
+        "value": "#8a8a8a"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffc7"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "FAQ"
+    },
+    {
+      "level": 2,
+      "text": "Pertanyaan yang Sering Diajukan"
+    },
+    {
+      "level": 3,
+      "text": "Masih punya pertanyaan lain?"
+    },
+    {
+      "level": 2,
+      "text": "Tanpa drama, hasil sesuai ekspektasi"
+    },
+    {
+      "level": 3,
+      "text": "MAIN MENU"
+    },
+    {
+      "level": 3,
+      "text": "LAYANAN"
+    },
+    {
+      "level": 3,
+      "text": "HUBUNGI KAMI"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "id",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              20
+            ],
+            "w": 1365,
+            "x": 30
+          },
+          "h": 75,
+          "pad": [
+            0,
+            30,
+            0,
+            30
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 22
+        },
+        {
+          "gap": 24,
+          "h": 35,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 529,
+          "y": 42
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1425,
+            "x": 0
+          },
+          "h": 1711,
+          "heading": "FAQ",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1425,
+            "x": 0
+          },
+          "h": 440,
+          "heading": "FAQ",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1290,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1290,
+            "x": 68
+          },
+          "h": 1321,
+          "heading": "Pertanyaan yang Sering Diajukan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 1425,
+          "y": 390
+        },
+        {
+          "background": "#101720",
+          "h": 1030,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "footer",
+          "w": 1425,
+          "y": 1711
+        },
+        {
+          "h": 262,
+          "heading": "MAIN MENU",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 249,
+          "y": 2339
+        }
+      ],
+      "page_h": 2740,
+      "page_w": 1425,
+      "type": {
+        "body": 18,
+        "h1": 90,
+        "h2": 40,
+        "h3": 22
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              20
+            ],
+            "w": 693,
+            "x": 30
+          },
+          "h": 74,
+          "pad": [
+            0,
+            30,
+            0,
+            30
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 753,
+          "y": 22
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 1839,
+          "heading": "FAQ",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 440,
+          "heading": "FAQ",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1290,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 1449,
+          "heading": "Pertanyaan yang Sering Diajukan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 753,
+          "y": 390
+        },
+        {
+          "background": "#101720",
+          "h": 1228,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 753,
+          "y": 1839
+        },
+        {
+          "h": 262,
+          "heading": "MAIN MENU",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 327,
+          "y": 2403
+        }
+      ],
+      "page_h": 3067,
+      "page_w": 753,
+      "type": {
+        "body": 18,
+        "h1": 64,
+        "h2": 40,
+        "h3": 22
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              18,
+              12
+            ],
+            "w": 366,
+            "x": 12
+          },
+          "h": 64,
+          "pad": [
+            0,
+            12,
+            0,
+            12
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 390,
+          "y": 12
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 2025,
+          "heading": "FAQ",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 440,
+          "heading": "FAQ",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1290,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 1635,
+          "heading": "Pertanyaan yang Sering Diajukan",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 390
+        },
+        {
+          "background": "#101720",
+          "h": 1739,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 390,
+          "y": 2025
+        },
+        {
+          "h": 262,
+          "heading": "MAIN MENU",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 330,
+          "y": 2861
+        }
+      ],
+      "page_h": 3764,
+      "page_w": 390,
+      "type": {
+        "body": 18,
+        "h1": 42,
+        "h2": 32,
+        "h3": 22
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:49514/",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "href": "http://127.0.0.1:49514/",
+      "text": "Beranda"
+    },
+    {
+      "href": "http://127.0.0.1:49514/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "http://127.0.0.1:49514/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "http://127.0.0.1:49514/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "http://127.0.0.1:49514/admin/",
+      "text": "Admin"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi.",
+      "text": "085888888"
+    },
+    {
+      "href": "http://127.0.0.1:49514/",
+      "text": "Home"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "Tanya Tim Kami"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20mendapatkan%20konsultasi%20gratis.",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "href": "http://127.0.0.1:49514/",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "href": "http://127.0.0.1:49514/",
+      "text": "Beranda"
+    },
+    {
+      "href": "http://127.0.0.1:49514/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "http://127.0.0.1:49514/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "http://127.0.0.1:49514/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "http://127.0.0.1:49514/admin/",
+      "text": "Panel Admin"
+    },
+    {
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "text": "Bangun Rumah"
+    },
+    {
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "text": "Design Arsitek"
+    },
+    {
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "text": "Renovasi Rumah"
+    },
+    {
+      "href": "http://127.0.0.1:49514/portofolio/",
+      "text": "Portofolio Proyek"
+    },
+    {
+      "href": "http://127.0.0.1:49514/#kalkulator",
+      "text": "Kalkulator Harga"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "085888888"
+    },
+    {
+      "href": "http://127.0.0.1:49514/faq/",
+      "text": "Kebijakan & Ketentuan"
+    },
+    {
+      "href": "http://127.0.0.1:49514/admin/",
+      "text": "Kelola Proyek (Admin)"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "Konsultasi Via WhatsApp"
+    }
+  ],
+  "meta": {
+    "description": "Pertanyaan yang sering diajukan seputar survei gratis, gambar 3D, RAB, kontrak kerja, pembayaran, dan masa garansi di MAZID KONTRAKTOR.",
+    "icons": [
+      "http://127.0.0.1:49514/favicon.ico",
+      "http://127.0.0.1:49514/favicon.svg"
+    ],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "box": {
+        "h": 75,
+        "w": 1425,
+        "x": 0,
+        "y": 22
+      },
+      "class": "site-header",
+      "color": "#4b4b4b",
+      "depth": 3,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 130,
+        "x": 60,
+        "y": 41
+      },
+      "class": "brand-link",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "font": "18px 400",
+      "href": "http://127.0.0.1:49514/",
+      "tag": "a",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 38,
+        "x": 60,
+        "y": 41
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 529,
+        "x": 243,
+        "y": 42
+      },
+      "class": "header-nav",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "display": "flex",
+      "flex": "row",
+      "font": "18px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 55,
+        "x": 243,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:49514/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 89,
+        "x": 322,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:49514/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 91,
+        "x": 435,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 62,
+        "x": 550,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:49514/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 27,
+        "x": 636,
+        "y": 42
+      },
+      "class": "nav-link active",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:49514/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 35,
+        "w": 85,
+        "x": 687,
+        "y": 42
+      },
+      "class": "nav-link nav-link-admin",
+      "color": "#000000",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:49514/admin/",
+      "tag": "a",
+      "text": "Admin"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 700,
+        "y": 53
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "13px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 45,
+        "w": 137,
+        "x": 1238,
+        "y": 37
+      },
+      "class": "phone-pill",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "font": "14px 600",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi.",
+      "tag": "a",
+      "text": "085888888"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1259,
+        "y": 53
+      },
+      "color": "#4b4b4b",
+      "depth": 7,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 1711,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#4b4b4b",
+      "depth": 3,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "main"
+    },
+    {
+      "background": "#1b1f12",
+      "box": {
+        "h": 440,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "page-hero",
+      "color": "#ffffff",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "18px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 440,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 92,
+        "w": 1365,
+        "x": 30,
+        "y": 213
+      },
+      "class": "page-hero-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "90px 700",
+      "tag": "h1",
+      "text": "FAQ"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 1365,
+        "x": 30,
+        "y": 321
+      },
+      "class": "breadcrumb",
+      "color": "#ffffff99",
+      "depth": 7,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 38,
+        "x": 30,
+        "y": 321
+      },
+      "color": "#ffffff99",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:49514/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 1321,
+        "w": 1425,
+        "x": 0,
+        "y": 390
+      },
+      "class": "rounded-sheet rounded-sheet-faq",
+      "color": "#4b4b4b",
+      "depth": 4,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 680,
+        "x": 373,
+        "y": 538
+      },
+      "class": "section-heading",
+      "color": "#000000",
+      "depth": 7,
+      "font": "40px 700",
+      "tag": "h2",
+      "text": "Pertanyaan yang Sering Diajukan"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 680,
+        "x": 373,
+        "y": 596
+      },
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Temukan informasi seputar survei gratis, desain 3D, RAB, kontrak kerja, termin pembayaran, hingga garansi di MAZID KONTRAKTOR."
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 700
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Survey"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 724
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 868
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Gambar 3D Gratis"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 891
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 940
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "RAB"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 963
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 1012
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Surat Kontrak"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 1035
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 1084
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Pembayaran"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 1107
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 1156
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Tahapan Pengerjaan"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 1179
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 1228
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Addendum"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 1251
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 1300
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Berita Acara Serah Terima"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 1323
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#000000",
+      "box": {
+        "h": 62,
+        "w": 1228,
+        "x": 99,
+        "y": 1372
+      },
+      "class": "faq-trigger",
+      "color": "#ffffff",
+      "depth": 8,
+      "font": "17px 700",
+      "tag": "button",
+      "text": "Masa Garansi"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1282,
+        "y": 1395
+      },
+      "color": "#dfad06",
+      "depth": 10,
+      "font": "17px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 576,
+        "x": 175,
+        "y": 1519
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "22px 700",
+      "tag": "h3",
+      "text": "Masih punya pertanyaan lain?"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 576,
+        "x": 175,
+        "y": 1550
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Tim MAZID KONTRAKTOR siap membantu langsung melalui WhatsApp di 085888888."
+    },
+    {
+      "background": "#d4a506",
+      "box": {
+        "h": 54,
+        "w": 196,
+        "x": 1054,
+        "y": 1520
+      },
+      "class": "btn-gold",
+      "color": "#000000",
+      "depth": 7,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "Tanya Tim Kami"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1215,
+        "y": 1538
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#101720",
+      "box": {
+        "h": 1030,
+        "w": 1425,
+        "x": 0,
+        "y": 1711
+      },
+      "class": "site-footer",
+      "color": "#ffffff",
+      "depth": 3,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 1030,
+        "w": 1425,
+        "x": 0,
+        "y": 1711
+      },
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#1e2226d9",
+      "box": {
+        "h": 170,
+        "w": 170,
+        "x": 628,
+        "y": 1855
+      },
+      "class": "footer-circle-cta",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20mendapatkan%20konsultasi%20gratis.",
+      "tag": "a",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "box": {
+        "h": 96,
+        "w": 680,
+        "x": 373,
+        "y": 2053
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "41.6px 700",
+      "tag": "h2",
+      "text": "Tanpa drama, hasil sesuai ekspektasi"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 520,
+        "x": 453,
+        "y": 2158
+      },
+      "color": "#ffffffc7",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Kami menawarkan transparansi penuh agar rumah impian Anda selesai tepat waktu bersama MAZID KONTRAKTOR."
+    },
+    {
+      "box": {
+        "h": 53,
+        "w": 136,
+        "x": 30,
+        "y": 2339
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "18px 400",
+      "href": "http://127.0.0.1:49514/",
+      "tag": "a",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 44,
+        "x": 30,
+        "y": 2339
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 102,
+        "w": 340,
+        "x": 30,
+        "y": 2407
+      },
+      "color": "#ffffffbf",
+      "depth": 7,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Mitra konstruksi tepercaya yang berdedikasi mewujudkan hunian, renovasi, dan bangunan komersial berkualitas tinggi bagi keluarga Indonesia."
+    },
+    {
+      "box": {
+        "h": 262,
+        "w": 249,
+        "x": 506,
+        "y": 2339
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 249,
+        "x": 506,
+        "y": 2339
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 7,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "MAIN MENU"
+    },
+    {
+      "box": {
+        "h": 228,
+        "w": 249,
+        "x": 506,
+        "y": 2373
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 58,
+        "x": 506,
+        "y": 2379
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 93,
+        "x": 506,
+        "y": 2418
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 96,
+        "x": 506,
+        "y": 2458
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 64,
+        "x": 506,
+        "y": 2498
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 29,
+        "x": 506,
+        "y": 2537
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 84,
+        "x": 506,
+        "y": 2577
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/admin/",
+      "tag": "a",
+      "text": "Panel Admin"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 249,
+        "x": 795,
+        "y": 2339
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 7,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "LAYANAN"
+    },
+    {
+      "box": {
+        "h": 188,
+        "w": 249,
+        "x": 795,
+        "y": 2373
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 103,
+        "x": 795,
+        "y": 2379
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "tag": "a",
+      "text": "Bangun Rumah"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 98,
+        "x": 795,
+        "y": 2418
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "tag": "a",
+      "text": "Design Arsitek"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 113,
+        "x": 795,
+        "y": 2458
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/layanan-kami/",
+      "tag": "a",
+      "text": "Renovasi Rumah"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 114,
+        "x": 795,
+        "y": 2498
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/portofolio/",
+      "tag": "a",
+      "text": "Portofolio Proyek"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 795,
+        "y": 2537
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:49514/#kalkulator",
+      "tag": "a",
+      "text": "Kalkulator Harga"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 311,
+        "x": 1084,
+        "y": 2339
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 7,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "HUBUNGI KAMI"
+    },
+    {
+      "box": {
+        "h": 129,
+        "w": 311,
+        "x": 1084,
+        "y": 2373
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 101,
+        "x": 1084,
+        "y": 2374
+      },
+      "color": "#e4ed64",
+      "depth": 9,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "085888888"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 2379
+      },
+      "color": "#e4ed64",
+      "depth": 10,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 2416
+      },
+      "color": "#ffffffbf",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 2450
+      },
+      "color": "#ffffffbf",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 2483
+      },
+      "color": "#ffffffbf",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 295,
+        "x": 30,
+        "y": 2677
+      },
+      "color": "#ffffff99",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "© 2026 MAZID KONTRAKTOR. All Rights Reserved."
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 132,
+        "x": 1117,
+        "y": 2677
+      },
+      "color": "#ffffff99",
+      "depth": 7,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:49514/faq/",
+      "tag": "a",
+      "text": "Kebijakan & Ketentuan"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 128,
+        "x": 1267,
+        "y": 2677
+      },
+      "color": "#ffffff99",
+      "depth": 7,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:49514/admin/",
+      "tag": "a",
+      "text": "Kelola Proyek (Admin)"
+    },
+    {
+      "background": "#22c15e",
+      "box": {
+        "h": 49,
+        "w": 239,
+        "x": 1162,
+        "y": 1030
+      },
+      "class": "whatsapp-float",
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "14px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "Konsultasi Via WhatsApp"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 19,
+        "x": 1184,
+        "y": 1045
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "14px 700",
+      "tag": "svg"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 2740,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "MAZID KONTRAKTOR Beranda Tentang Kami Layanan Kami Portofolio FAQ Admin Layanan Konsultasi: 085888888 FAQ Home • FAQ PUSAT BANTUAN Pertanyaan yang Sering Diajukan Temukan informasi seputar survei gratis, desain 3D, RAB, kontrak kerja, termin pembayaran, hingga garansi di MAZID KONTRAKTOR. Survey Tim MAZID KONTRAKTOR menyediakan layanan survei lokasi awal untuk mengukur lahan atau kondisi bangunan eksisting, berdiskusi terkait kebutuhan ruang, serta memastikan kesiapan teknis sebelum penyusunan penawaran. Hubungi 085888888 untuk menjadwalkan survei. Gambar 3D Gratis RAB Surat Kontrak Pembayaran Tahapan Pengerjaan Addendum Berita Acara Serah Terima Masa Garansi Masih punya pertanyaan lain? Tim MAZID KONTRAKTOR siap membantu langsung melalui WhatsApp di 085888888. Tanya Tim Kami Dapatkan Konsultasi Gratis Tanpa drama, hasil sesuai ekspektasi Kami menawarkan transparansi penuh agar rumah impian Anda selesai tepat waktu bersama MAZID KONTRAKTOR. MAZID KONTRAKTOR Mitra konstruksi tepercaya yang berdedikasi mewujudkan hunian, renovasi, dan bangunan komersial berkualitas tinggi bagi keluarga Indonesia. MAIN MENU Beranda Tentang Kami Layanan Kami Portofolio FAQ Panel Admin LAYANAN Bangun Rumah Design Arsitek Renovasi Rumah Portofolio Proyek Kalkulator Harga HUBUNGI KAMI 085888888 halo@mazidkontraktor.id Jabodetabek & Bandung, Indonesia Senin – Sabtu, 08.00 – 17.00 WIB © 2026 MAZID KONTRAKTOR. All Rights Reserved. Kebijakan & Ketentuan Kelola Proyek (Admin) Konsultasi Via WhatsApp",
+  "title": "FAQ — MAZID KONTRAKTOR",
+  "unreadable_stylesheets": 2,
+  "url": "http://127.0.0.1:49514/faq/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

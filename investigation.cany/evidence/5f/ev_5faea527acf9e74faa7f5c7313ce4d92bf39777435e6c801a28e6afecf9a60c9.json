@@ -1,0 +1,65 @@
+{
+  "id": "ev_5faea527acf9e74faa7f5c7313ce4d92bf39777435e6c801a28e6afecf9a60c9",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:61286/faq/"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "http://127.0.0.1:61286/faq/",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.109",
+    "dialogs": [],
+    "facts": {
+      "elements": 330,
+      "forms": 0,
+      "height": 2770,
+      "images": 0,
+      "lang": "id",
+      "links": 27,
+      "ready": "complete",
+      "title": "FAQ — MAZID KONTRAKTOR",
+      "url": "http://127.0.0.1:61286/faq/",
+      "width": 1425
+    },
+    "health": {
+      "errors": [],
+      "failed_requests": []
+    },
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "FAQ — MAZID KONTRAKTOR",
+    "url": "http://127.0.0.1:61286/faq/"
+  },
+  "summary": "Opened http://127.0.0.1:61286/faq/: \"FAQ — MAZID KONTRAKTOR\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": false,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:61286/faq/"
+    }
+  ],
+  "links": []
+}

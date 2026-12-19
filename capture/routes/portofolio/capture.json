@@ -1,0 +1,3742 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 3
+    },
+    "lang": "id",
+    "unnamed_controls": 16,
+    "unnamed_examples": [
+      "a.project-button",
+      "a.project-button",
+      "a.project-button",
+      "a.project-button",
+      "a.project-button"
+    ]
+  },
+  "assets": {
+    "background_images": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAggAAAGQCAYAAADLIZjQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAsvSURBVHgB7d2NcRPXGsfhV55bAHRgKgAqiF0BUMGFChIqIFQQqCBQQZwKUCqIqYDtINwKfM9Ba1D8t7Bs2cbSPs/MQf4QjD5m2J/Ont2d1Q05OTm5124O2thv42Ebj9q4N34PAFzOMI7PbXxsY97G8Ww2+1w3YFbXaIyCn2sRBgcFANy0eRt/tnHUYmGoa3ItgdDC4KDdvCpRAAA/0ryN1y0U5rWhjQJBGADAnTS08bKFwlFd0ZUCoYXBfrv5vYQBANxl72oxozDUJe3VJbU46GsM/i5xAAB33fM2PrRt9/O6pLVnEMYFiH13wi8FAGybN20m4eW6d14rEMY4+FCLQxUBgO103MazdXY5XBgI43qDHgf7BQBsu6GNw4si4buBIA4AYCcNbTz+3kmWLlqk+EeJAwDYNfu1WLx4b9UdVgZC+0u/lTUHALCr+jb+1apfnruLYTwc4vcCAHZdP6HSm7M/jECw7gAAJqWvQ3h8dtHiebsY+nTDfgEAU9DXIcReg3/NILTZg6e1WJgIAEzL4fJFns4GwqcyewAAUzRvgXB4+s3XXQzjlRn3CwCYooOxBb5YXoPwqgCAKfvaAl92MYxHLnwqAGDq7vczLJ7OIDwtAIDxqs2ngfCkAACqfup/zMbzMP9TAAAL9/sMgustAADLDnogHBQAwDf7PRAeFgDANw97INwrAIBvHvVA2C8AgG/u9aMYTgoAYMleAQCcIRAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgCAQAIAgEACAIBAAgPCfAoC7ZWhj3sbH8evj/sPZbDYs3+nk5GS/3dwbx6M2fmpjf/yaDc3aC3xSAPDjfK5FBLxv46iFwOfawBgOB208aeNpcSUCAYAfZd7Gn2282zQKVmmbuD670CPhVS1mF1iTQADgts3beN2iYF63qG3uDtrNb2UXxFoEAgC3ZWjjxW2HwVlts/e8zChcqB/FMBQA3Ky3bTz+0XHQtcfQd2k8aF++LlYZeiDcyH4fAKjFh9DDtkH+5abWGVxVezy/tpvD8kH5PF8C4WMBwPXrRyYc3oVZg1XGx9Yj4bhY9r8eCF4UAK7b+7bxfXz23AV3UX+M/bHW4jBLFo6tQQDguvUjFJ7Xlhkfs3UJC/PZeIzoPwUAm3vb1xvUFmvbxTft5ueatvt746KReQHAZo62PQ668Tkc1XTNexucXqzprwKAqxvaeFG7oz+Xoaapn92yZv0PuxkA2ECfid6KBYmXMV7T4e9aXAxqSh709/LLDILdDABs4PWuxUE3PqepLVqcn76Xs9OfjOeo/lAAsL6+7uBZ7bC2fezbxoOahq/nrZgt/3RiLwIAm3uwi7MHy8ZdDZ9q9w3jKai/2DvzS8d/ArCut7seB92EdjW8XP5mdva3ZhEAWMNQi+nooSZgXMzfZxF2dcFiv4DVv45C2TvnTv0OLuAEwPfs5MLEVcbF/Ls6izDUOc8tAmGiqzYBWF9fmPiuJqY9536GxXntnnNjb7bq3k41CcA5hprQroWzdvDcCCtPjf29QOhPvq9HeFQAsPBiirMHy9r28Wm7+aO23/F4Fctz7a36xbi/pV8jeygAWExFv6uJa69Bv07D29puQxvfPX/FrC4wTqf0mYT9AmCqdv6ESJe1xUf9DbXGbqK9usD4D/SZhOMCYIr6//+7dCGm69KDadu2jf3xrnXdjAsDoev/0LifYtunVAC4nKGNZ+NuZ5aMr0mPhKG2Q1+Q+Hjd93KtQDg1rnSc8iUwAaZk7U+bUzW+Nv0D9F2eSehB8HLV0QqrXCoQunGBSt/l8L4A2FV9xvjQzMHF+mt0h2fZ57WIvDd1SZcOhG7c5fC8tmtqBYCLff20KQ4uZ/yE3q9ncBdet3ktAu/K56y48CiGdYyXin5VruEAsM364Xsv7VLYzHj0369t/Ldu37wWh6POa0PXEginxheln0DiSYkFgG3QP+3Oa7GAbV5cm1sMhXkbf7Xx5jpnfa41EJaNZ2LsZ2E8aONhLU5LuV/OpwDwI/UNyFCLRXV9o3JkV8LNGkPhoL5tD/v3VzlV81CL96+/dx/H7+c39f79HwjdksEU2kRkAAAAAElFTkSuQmCC",
+      "https://ngebangunrumah.com/wp-content/uploads/2025/03/projects-bc.jpg.webp",
+      "https://ngebangunrumah.com/wp-content/uploads/2026/05/rumahmewahminimalisjpg.jpg.webp",
+      "https://ngebangunrumah.com/wp-content/uploads/2025/03/footer-bg.jpg.webp"
+    ],
+    "fonts": [
+      "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/new/Switzer-Semibold.woff2",
+      "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/new/URWGothicL-Demi.woff2",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+      "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/new/Switzer-Regular.woff2",
+      "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/icons/spaciaz-icon-1.0.0.woff2"
+    ],
+    "images": [
+      {
+        "alt": "LOGO BARU NR BLACK",
+        "h": 40,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2025/03/LOGO-BARU-NR-BLACK-1.png.webp",
+        "w": 174
+      },
+      {
+        "alt": "Template Watermark 02 2 Bangun Rumah Ibu Rani Ramadhanti",
+        "h": 625,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-2.jpg.webp",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 02 1 Renovasi Rumah Bapak Billy C. Darmawan",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 23 Bangun Kostan Skena Kost Bapak Ade",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "WM DEDE 03 Renovasi Rumah Bapak Dede",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "WM ISYUNARI 01 Renovasi Rumah Bapak Isyunari",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "WM DIANA 02 Renovasi Rumah Ibu Diana",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 13 Bangun Kontrakan Bapak Ignatius Tri Agung",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "01 Pembangunan Ruko Bapak Barata Deka Nugraha",
+        "h": 2560,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDI5IiBoZWlnaHQ9IjI1NjAiIHZpZXdCb3g9IjAgMCAxNDI5IDI1NjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+",
+        "w": 1429
+      },
+      {
+        "alt": "Template Watermark 02.jpg 1 Renovasi Rumah Bapak Steve",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 02 Bangun Rumah Bapak Catur",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Rumah-Mewah",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "3D 2 2 1 Bangun Rumah Bapak Yoga",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Sidik 01 1 Bangun Rumah Bapak Sidik Jaelani",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "WM GANJAR 01.jpg Renovasi Rumah Bapak Ganjar",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "030774c0 439c 49ac a094 612a523e444e Renovasi Rumah Bapak Afandi",
+        "h": 1254,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiIHZpZXdCb3g9IjAgMCAxMjU0IDEyNTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+",
+        "w": 1254
+      },
+      {
+        "alt": "Template Watermark 02 2 Bangun Rumah Ibu Rani Ramadhanti",
+        "h": 625,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-2.jpg.webp",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 02 1 Renovasi Rumah Bapak Billy C. Darmawan",
+        "h": 625,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-1.jpg.webp",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 23 Bangun Kostan Skena Kost Bapak Ade",
+        "h": 625,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_23.jpg.webp",
+        "w": 625
+      },
+      {
+        "alt": "WM DEDE 03 Renovasi Rumah Bapak Dede",
+        "h": 625,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-DEDE_03.jpg.webp",
+        "w": 625
+      },
+      {
+        "alt": "WM ISYUNARI 01 Renovasi Rumah Bapak Isyunari",
+        "h": 625,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-ISYUNARI_01.jpg.webp",
+        "w": 625
+      },
+      {
+        "alt": "WM DIANA 02 Renovasi Rumah Ibu Diana",
+        "h": 625,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-DIANA_02.jpg.webp",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 13 Bangun Kontrakan Bapak Ignatius Tri Agung",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "01 Pembangunan Ruko Bapak Barata Deka Nugraha",
+        "h": 2560,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDI5IiBoZWlnaHQ9IjI1NjAiIHZpZXdCb3g9IjAgMCAxNDI5IDI1NjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+",
+        "w": 1429
+      },
+      {
+        "alt": "Template Watermark 02.jpg 1 Renovasi Rumah Bapak Steve",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Template Watermark 02 Bangun Rumah Bapak Catur",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Rumah-Mewah",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "3D 2 2 1 Bangun Rumah Bapak Yoga",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "Sidik 01 1 Bangun Rumah Bapak Sidik Jaelani",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "WM GANJAR 01.jpg Renovasi Rumah Bapak Ganjar",
+        "h": 625,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+        "w": 625
+      },
+      {
+        "alt": "030774c0 439c 49ac a094 612a523e444e Renovasi Rumah Bapak Afandi",
+        "h": 1254,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiIHZpZXdCb3g9IjAgMCAxMjU0IDEyNTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+",
+        "w": 1254
+      },
+      {
+        "alt": "logo nr black",
+        "h": 69,
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iNjkiIHZpZXdCb3g9IjAgMCAzMDAgNjkiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+",
+        "w": 300
+      },
+      {
+        "alt": "PT Sans Sari Lestari",
+        "h": 80,
+        "src": "https://ngebangunrumah.com/wp-content/uploads/2025/03/cropped-logo-nr-black.webp",
+        "w": 348
+      }
+    ],
+    "inline_scripts": 33,
+    "requests": [
+      {
+        "bytes": 69330,
+        "type": "link",
+        "url": "https://ngebangunrumah.com/wp-content/cache/ls/css/86e86cfeeb348ef3c79a03b019afb479.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css"
+      },
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css"
+      },
+      {
+        "bytes": 0,
+        "type": "script",
+        "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      },
+      {
+        "bytes": 230238,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2025/03/projects-bc.jpg.webp"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/05/rumahmewahminimalisjpg.jpg.webp"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2025/03/footer-bg.jpg.webp"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/new/Switzer-Semibold.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/new/URWGothicL-Demi.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/new/Switzer-Regular.woff2"
+      },
+      {
+        "bytes": 0,
+        "type": "css",
+        "url": "https://ngebangunrumah.com/themes/61f2b87a5e/assets/fonts/icons/spaciaz-icon-1.0.0.woff2"
+      },
+      {
+        "bytes": 302,
+        "type": "fetch",
+        "url": "https://ngebangunrumah.com/wp-content/plugins/litespeed-cache/guest.vary.php"
+      },
+      {
+        "bytes": 300,
+        "type": "xmlhttprequest",
+        "url": "https://ngebangunrumah.com/cdn-cgi/rum"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2025/03/LOGO-BARU-NR-BLACK-1.png.webp"
+      },
+      {
+        "bytes": 23106,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-2.jpg.webp"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2025/03/cropped-logo-nr-black.webp"
+      },
+      {
+        "bytes": 0,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-2.jpg.webp"
+      },
+      {
+        "bytes": 22338,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-1.jpg.webp"
+      },
+      {
+        "bytes": 26774,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_23.jpg.webp"
+      },
+      {
+        "bytes": 41492,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-DEDE_03.jpg.webp"
+      },
+      {
+        "bytes": 39662,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-ISYUNARI_01.jpg.webp"
+      },
+      {
+        "bytes": 43664,
+        "type": "img",
+        "url": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-DIANA_02.jpg.webp"
+      }
+    ],
+    "scripts": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ],
+    "stylesheets": [
+      "https://ngebangunrumah.com/wp-content/cache/ls/css/86e86cfeeb348ef3c79a03b019afb479.css?ver=5ad76",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css",
+      "https://ngebangunrumah.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 150,
+      "query": "max-width 150px"
+    },
+    {
+      "count": 1,
+      "px": 320,
+      "query": "max-width 320px"
+    },
+    {
+      "count": 1,
+      "px": 410,
+      "query": "min-width 410px"
+    },
+    {
+      "count": 1,
+      "px": 420,
+      "query": "max-width 420px"
+    },
+    {
+      "count": 1,
+      "px": 479,
+      "query": "max-width 479px"
+    },
+    {
+      "count": 1,
+      "px": 480,
+      "query": "max-width 480px"
+    },
+    {
+      "count": 3,
+      "px": 520,
+      "query": "max-width 520px"
+    },
+    {
+      "count": 1,
+      "px": 560,
+      "query": "max-width 560px"
+    },
+    {
+      "count": 5,
+      "px": 568,
+      "query": "min-width 568px"
+    },
+    {
+      "count": 1,
+      "px": 568,
+      "query": "max-width 568px"
+    },
+    {
+      "count": 3,
+      "px": 600,
+      "query": "min-width 600px"
+    },
+    {
+      "count": 2,
+      "px": 600,
+      "query": "max-width 600px"
+    },
+    {
+      "count": 1,
+      "px": 601,
+      "query": "min-width 601px"
+    },
+    {
+      "count": 2,
+      "px": 640,
+      "query": "max-width 640px"
+    },
+    {
+      "count": 31,
+      "px": 767,
+      "query": "max-width 767px"
+    },
+    {
+      "count": 1,
+      "px": 767,
+      "query": "min-width 767px"
+    },
+    {
+      "count": 26,
+      "px": 768,
+      "query": "min-width 768px"
+    },
+    {
+      "count": 4,
+      "px": 768,
+      "query": "max-width 768px"
+    },
+    {
+      "count": 1,
+      "px": 782,
+      "query": "min-width 782px"
+    },
+    {
+      "count": 2,
+      "px": 782,
+      "query": "max-width 782px"
+    },
+    {
+      "count": 1,
+      "px": 783,
+      "query": "min-width 783px"
+    },
+    {
+      "count": 1,
+      "px": 820,
+      "query": "max-width 820px"
+    },
+    {
+      "count": 10,
+      "px": 880,
+      "query": "max-width 880px"
+    },
+    {
+      "count": 1,
+      "px": 880,
+      "query": "min-width 880px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 46,
+        "value": "#ffffff00"
+      },
+      {
+        "count": 30,
+        "value": "#e4ed64"
+      },
+      {
+        "count": 20,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#00000005"
+      },
+      {
+        "count": 1,
+        "value": "#22c15e"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#000000",
+      "--background": "#FFFFFF",
+      "--background_light": "#F6F3EC",
+      "--border": "#E0E0E0",
+      "--container": "1320px",
+      "--dark": "#000",
+      "--direction-multiplier": "1",
+      "--e-global-typography-accent-font-family": "\"Involve\", \"HelveticaNeue-Light\", \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, \"Lucida Grande\", sans-seri",
+      "--e-global-typography-text-font-family": "\"Switzer\", \"HelveticaNeue-Light\", \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, \"Lucida Grande\", sans-seri",
+      "--gutter-width": "30px",
+      "--page-breadcrumb-display": "block",
+      "--page-title-display": "block",
+      "--primary": "#E4ED64",
+      "--primary_hover": "#CDD55A",
+      "--scroll-bar": "8px",
+      "--swiper-navigation-size": "44px",
+      "--swiper-theme-color": "#007aff",
+      "--text": "#4B4B4B",
+      "--text_light": "#8A8A8A",
+      "--white": "#ffffff",
+      "--wp--preset--aspect-ratio--16-9": "16/9",
+      "--wp--preset--aspect-ratio--2-3": "2/3",
+      "--wp--preset--aspect-ratio--3-2": "3/2",
+      "--wp--preset--aspect-ratio--3-4": "3/4",
+      "--wp--preset--aspect-ratio--4-3": "4/3",
+      "--wp--preset--aspect-ratio--9-16": "9/16",
+      "--wp--preset--aspect-ratio--square": "1",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+      "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+      "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 8",
+      "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+      "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+      "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+      "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+      "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+      "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+      "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+      "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+      "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+      "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+      "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+      "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+      "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+      "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+      "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)"
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Involve",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "spaciaz-icon",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "normal"
+      },
+      {
+        "family": "dearflip",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "eicons",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Font Awesome 5 Brands",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Font Awesome 5 Free",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "900"
+      },
+      {
+        "family": "Font Awesome 5 Free",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "900"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 29,
+        "value": "16px"
+      },
+      {
+        "count": 16,
+        "value": "36px"
+      },
+      {
+        "count": 15,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "90px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 44,
+        "value": "600"
+      },
+      {
+        "count": 17,
+        "value": "700"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 52,
+        "value": "Switzer, HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, \"Lucida Grande\", sans-serif"
+      },
+      {
+        "count": 18,
+        "value": "Involve, HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, \"Lucida Grande\", sans-serif"
+      },
+      {
+        "count": 4,
+        "value": "Switzer, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 15,
+        "value": "520px"
+      },
+      {
+        "count": 3,
+        "value": "1730px"
+      },
+      {
+        "count": 1,
+        "value": "1320px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 61,
+        "value": "30px"
+      },
+      {
+        "count": 16,
+        "value": "20px"
+      },
+      {
+        "count": 16,
+        "value": "50%"
+      },
+      {
+        "count": 1,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "50px 50px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "0px 0px 80px 80px"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.1) 0px 0px 50px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 112,
+        "value": "10px"
+      },
+      {
+        "count": 57,
+        "value": "20px"
+      },
+      {
+        "count": 54,
+        "value": "30px"
+      },
+      {
+        "count": 33,
+        "value": "50px"
+      },
+      {
+        "count": 30,
+        "value": "60px"
+      },
+      {
+        "count": 15,
+        "value": "13px"
+      },
+      {
+        "count": 15,
+        "value": "22px"
+      },
+      {
+        "count": 14,
+        "value": "3px"
+      },
+      {
+        "count": 10,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "63px"
+      },
+      {
+        "count": 3,
+        "value": "2px"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      },
+      {
+        "count": 2,
+        "value": "-1px"
+      },
+      {
+        "count": 2,
+        "value": "8px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "220px"
+      },
+      {
+        "count": 1,
+        "value": "100px"
+      },
+      {
+        "count": 1,
+        "value": "-150px"
+      },
+      {
+        "count": 1,
+        "value": "21.6px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 58,
+        "value": "#000000"
+      },
+      {
+        "count": 9,
+        "value": "#4b4b4b"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#8a8a8a"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff99"
+      }
+    ]
+  },
+  "forms": [
+    {
+      "action": "",
+      "fields": [
+        {
+          "label": "",
+          "name": "username",
+          "placeholder": "Username",
+          "required": true,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "",
+          "name": "password",
+          "placeholder": "Password",
+          "required": true,
+          "tag": "input",
+          "type": "password"
+        },
+        {
+          "label": "",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "button",
+          "type": "submit"
+        },
+        {
+          "label": "",
+          "name": "action",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "hidden"
+        },
+        {
+          "label": "",
+          "name": "security-login",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "hidden"
+        },
+        {
+          "label": "",
+          "name": "_wp_http_referer",
+          "placeholder": "",
+          "required": false,
+          "tag": "input",
+          "type": "hidden"
+        }
+      ],
+      "method": "get"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Portofolio"
+    },
+    {
+      "level": 2,
+      "text": ""
+    },
+    {
+      "level": 3,
+      "text": ""
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "id",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "h": 83,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "nav",
+          "w": 531,
+          "y": 30
+        },
+        {
+          "h": 26,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1365,
+          "y": 484
+        },
+        {
+          "h": 10020,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 1290,
+          "y": 650
+        },
+        {
+          "h": 10020,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 1290,
+          "y": 650
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 1365,
+            "x": 30
+          },
+          "h": 937,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 1425,
+          "y": 10770
+        },
+        {
+          "h": 266,
+          "pad": [
+            15,
+            30,
+            15,
+            30
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 410,
+          "y": 833
+        }
+      ],
+      "page_h": 11707,
+      "page_w": 1425,
+      "type": {
+        "body": 18,
+        "h1": 90,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "h": 26,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 693,
+          "y": 384
+        },
+        {
+          "h": 650,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 693,
+          "y": 550
+        },
+        {
+          "h": 650,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "article",
+          "w": 693,
+          "y": 550
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 693,
+            "x": 30
+          },
+          "h": 1078,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 753,
+          "y": 1300
+        },
+        {
+          "h": 266,
+          "pad": [
+            15,
+            30,
+            15,
+            30
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 410,
+          "y": 500
+        }
+      ],
+      "page_h": 2378,
+      "page_w": 753,
+      "type": {
+        "body": 36,
+        "h1": 64,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "h": 26,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 360,
+          "y": 224
+        },
+        {
+          "h": 9610,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 360,
+          "y": 350
+        },
+        {
+          "h": 9610,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 360,
+          "y": 350
+        },
+        {
+          "h": 957,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 390,
+          "y": 10060
+        },
+        {
+          "h": 266,
+          "pad": [
+            15,
+            30,
+            15,
+            30
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 330,
+          "y": 2613
+        }
+      ],
+      "page_h": 11017,
+      "page_w": 390,
+      "type": {
+        "body": 36,
+        "h1": 42,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": "PT Sans Sari Lestari"
+    },
+    {
+      "href": "https://ngebangunrumah.com/portofolio/#",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": "Beranda"
+    },
+    {
+      "href": "https://ngebangunrumah.com/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "https://ngebangunrumah.com/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "https://ngebangunrumah.com/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "https://ngebangunrumah.com/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "https://wa.me/6281211127446?text=",
+      "text": "081211127446"
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": "Home"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-ibu-rani-ramadhanti/",
+      "text": "Bangun Rumah Ibu Rani Ramadhanti"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-ibu-rani-ramadhanti/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-billy-c-darmawan/",
+      "text": "Renovasi Rumah Bapak Billy C. Darmawan"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-billy-c-darmawan/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kostan-skena-kost-bapak-ade/",
+      "text": "Bangun Kostan Skena Kost Bapak Ade"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kostan-skena-kost-bapak-ade/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-dede/",
+      "text": "Renovasi Rumah Bapak Dede"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-dede/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta-selatan/",
+      "text": "Jakarta Selatan"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/tangerang-selatan/",
+      "text": "Tangerang Selatan"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-isyunari/",
+      "text": "Renovasi Rumah Bapak Isyunari"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-isyunari/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-ibu-diana/",
+      "text": "Renovasi Rumah Ibu Diana"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-ibu-diana/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/depok/",
+      "text": "Depok"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kontrakan-bapak-ignatius-tri-agung/",
+      "text": "Bangun Kontrakan Bapak Ignatius Tri Agung"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kontrakan-bapak-ignatius-tri-agung/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/depok/",
+      "text": "Depok"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/pembangunan-ruko-bapak-barata-deka-nugraha/",
+      "text": "Pembangunan Ruko Bapak Barata Deka Nugraha"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/pembangunan-ruko-bapak-barata-deka-nugraha/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-steve/",
+      "text": "Renovasi Rumah Bapak Steve"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-steve/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-catur/",
+      "text": "Bangun Rumah Bapak Catur"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-catur/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-basori/",
+      "text": "Bangun Rumah Bapak Basori"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-basori/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-yoga/",
+      "text": "Bangun Rumah Bapak Yoga"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-yoga/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bandung/",
+      "text": "Bandung"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-sidik-jaelani/",
+      "text": "Bangun Rumah Bapak Sidik Jaelani"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-sidik-jaelani/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/tangerang/",
+      "text": "Tangerang"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bapak-ganjar/",
+      "text": "Renovasi Rumah Bapak Ganjar"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bapak-ganjar/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-afandi/",
+      "text": "Renovasi Rumah Bapak Afandi"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-afandi/",
+      "text": "explore project"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-ibu-rani-ramadhanti/",
+      "text": "Bangun Rumah Ibu Rani Ramadhanti"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-ibu-rani-ramadhanti/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-billy-c-darmawan/",
+      "text": "Renovasi Rumah Bapak Billy C. Darmawan"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-billy-c-darmawan/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kostan-skena-kost-bapak-ade/",
+      "text": "Bangun Kostan Skena Kost Bapak Ade"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kostan-skena-kost-bapak-ade/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-dede/",
+      "text": "Renovasi Rumah Bapak Dede"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-dede/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-isyunari/",
+      "text": "Renovasi Rumah Bapak Isyunari"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta-selatan/",
+      "text": "Jakarta Selatan"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/tangerang-selatan/",
+      "text": "Tangerang Selatan"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-isyunari/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-ibu-diana/",
+      "text": "Renovasi Rumah Ibu Diana"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-ibu-diana/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kontrakan-bapak-ignatius-tri-agung/",
+      "text": "Bangun Kontrakan Bapak Ignatius Tri Agung"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/depok/",
+      "text": "Depok"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-kontrakan-bapak-ignatius-tri-agung/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/pembangunan-ruko-bapak-barata-deka-nugraha/",
+      "text": "Pembangunan Ruko Bapak Barata Deka Nugraha"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/depok/",
+      "text": "Depok"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/pembangunan-ruko-bapak-barata-deka-nugraha/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-steve/",
+      "text": "Renovasi Rumah Bapak Steve"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-steve/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-catur/",
+      "text": "Bangun Rumah Bapak Catur"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-catur/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-basori/",
+      "text": "Bangun Rumah Bapak Basori"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-basori/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-yoga/",
+      "text": "Bangun Rumah Bapak Yoga"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "text": "Jakarta"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-yoga/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-sidik-jaelani/",
+      "text": "Bangun Rumah Bapak Sidik Jaelani"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bandung/",
+      "text": "Bandung"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-sidik-jaelani/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bapak-ganjar/",
+      "text": "Renovasi Rumah Bapak Ganjar"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/tangerang/",
+      "text": "Tangerang"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/bapak-ganjar/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "text": "COMPLETED"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-afandi/",
+      "text": "Renovasi Rumah Bapak Afandi"
+    },
+    {
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "text": "Bogor"
+    },
+    {
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-afandi/",
+      "text": ""
+    },
+    {
+      "href": "https://wa.me/6281211127446?text=",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": ""
+    },
+    {
+      "href": "tel:6281211127446",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/kebijakan-privasi/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/ketentuan-pengguna/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/kebijakan-privasi/",
+      "text": "Kebijakan Privasi"
+    },
+    {
+      "href": "https://ngebangunrumah.com/ketentuan-pengguna/",
+      "text": "Ketentuan Pengguna"
+    },
+    {
+      "href": "https://ngebangunrumah.com/daftar",
+      "text": "Create an Account"
+    },
+    {
+      "href": "https://ngebangunrumah.com/rumahlock?ltk=d7f83fe3009ab0436f26e9d0ab2f6903&action=lostpassword&redirect_to=https%3A%2F%2Fngebangunrumah.com%2Fportofolio%2F",
+      "text": "Lost your password?"
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": "PT Sans Sari Lestari"
+    },
+    {
+      "href": "https://ngebangunrumah.com/portofolio/#",
+      "text": ""
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": "Beranda"
+    },
+    {
+      "href": "https://ngebangunrumah.com/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "https://ngebangunrumah.com/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "https://ngebangunrumah.com/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "https://ngebangunrumah.com/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "https://ngebangunrumah.com/",
+      "text": "Beranda"
+    },
+    {
+      "href": "https://ngebangunrumah.com/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "https://ngebangunrumah.com/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "https://ngebangunrumah.com/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "https://ngebangunrumah.com/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "https://ngebangunrumah.com/portofolio/#",
+      "text": ""
+    }
+  ],
+  "meta": {
+    "description": "Kami mengkhususkan diri pada perencanaan, pelaksanaan konstruksi bangunan dan interior furniture, dengan menyajikan kemudahan dan kenyamanan gaya hidup.",
+    "icons": [
+      "https://ngebangunrumah.com/wp-content/uploads/2025/01/cropped-icon-ngebangun-32x32.png",
+      "https://ngebangunrumah.com/wp-content/uploads/2025/01/cropped-icon-ngebangun-192x192.png",
+      "https://ngebangunrumah.com/wp-content/uploads/2025/01/cropped-icon-ngebangun-180x180.png"
+    ],
+    "og_image": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-2.jpg",
+    "og_title": "Portofolio - PT Sans Sari Lestari",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 40,
+        "w": 174,
+        "x": 60,
+        "y": 52
+      },
+      "class": "elementor-clickable",
+      "color": "#000000",
+      "depth": 12,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/",
+      "tag": "a"
+    },
+    {
+      "alt": "LOGO BARU NR BLACK",
+      "box": {
+        "h": 40,
+        "w": 174,
+        "x": 60,
+        "y": 52
+      },
+      "class": "hfe-site-logo-img elementor-animation- entered litespeed-loaded",
+      "color": "#000000",
+      "depth": 15,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2025/03/LOGO-BARU-NR-BLACK-1.png.webp",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 83,
+        "w": 531,
+        "x": 295,
+        "y": 30
+      },
+      "class": "main-navigation",
+      "color": "#4b4b4b",
+      "depth": 12,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 83,
+        "w": 571,
+        "x": 275,
+        "y": 30
+      },
+      "class": "menu",
+      "color": "#4b4b4b",
+      "depth": 14,
+      "display": "block",
+      "font": "18px 400",
+      "id": "menu-1-0ab291e",
+      "tag": "ul"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 83,
+        "w": 103,
+        "x": 275,
+        "y": 30
+      },
+      "color": "#000000",
+      "depth": 16,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 83,
+        "w": 141,
+        "x": 378,
+        "y": 30
+      },
+      "color": "#000000",
+      "depth": 16,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 83,
+        "w": 144,
+        "x": 520,
+        "y": 30
+      },
+      "color": "#000000",
+      "depth": 16,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 83,
+        "w": 111,
+        "x": 664,
+        "y": 30
+      },
+      "color": "#000000",
+      "depth": 16,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 83,
+        "w": 71,
+        "x": 775,
+        "y": 30
+      },
+      "color": "#000000",
+      "depth": 16,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 54,
+        "w": 173,
+        "x": 1207,
+        "y": 45
+      },
+      "class": "elementor-button-link elementor-button elementor-size-sm",
+      "color": "#000000",
+      "depth": 12,
+      "font": "16px 600",
+      "href": "https://wa.me/6281211127446?text=",
+      "role": "button",
+      "tag": "a",
+      "text": "081211127446"
+    },
+    {
+      "box": {
+        "h": 95,
+        "w": 1365,
+        "x": 30,
+        "y": 169
+      },
+      "class": "spaciaz-title",
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "90px 700",
+      "tag": "h1",
+      "text": "Portofolio"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 1365,
+        "x": 30,
+        "y": 484
+      },
+      "color": "#4b4b4b",
+      "depth": 10,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 26,
+        "w": 1365,
+        "x": 30,
+        "y": 484
+      },
+      "class": "hfe-breadcrumbs hfe-breadcrumbs-show-home",
+      "color": "#ffffff99",
+      "depth": 11,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 20,
+        "w": 38,
+        "x": 30,
+        "y": 488
+      },
+      "color": "#000000",
+      "depth": 13,
+      "font": "14px 600",
+      "href": "https://ngebangunrumah.com/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "box": {
+        "h": 10020,
+        "w": 1290,
+        "x": 68,
+        "y": 650
+      },
+      "class": "site-main",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "display": "block",
+      "font": "18px 400",
+      "id": "main",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 10020,
+        "w": 1290,
+        "x": 68,
+        "y": 650
+      },
+      "class": "post-955 page type-page status-publish hentry",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "block",
+      "font": "18px 400",
+      "id": "post-955",
+      "tag": "article"
+    },
+    {
+      "alt": "Template Watermark 02 2 Bangun Rumah Ibu Rani Ramadhanti",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 2667
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image entered litespeed-loaded",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-2.jpg.webp",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 2812
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 2860
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Bangun Rumah Ibu Rani Ramadhanti"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 395,
+        "x": 794,
+        "y": 2859
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-ibu-rani-ramadhanti/",
+      "tag": "a",
+      "text": "Bangun Rumah Ibu Rani Ramadhanti"
+    },
+    {
+      "box": {
+        "h": 52,
+        "w": 400,
+        "x": 794,
+        "y": 2995
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "“Respon dari Pihak ngebangunrumah.com sangat Cepat, dan sangat Responsif”"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 45,
+        "x": 822,
+        "y": 3088
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "tag": "a",
+      "text": "Bogor"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 3139
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-ibu-rani-ramadhanti/",
+      "tag": "a"
+    },
+    {
+      "alt": "Template Watermark 02 1 Renovasi Rumah Bapak Billy C. Darmawan",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 2667
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image entered litespeed-loaded",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_02-1.jpg.webp",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 2805
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 2853
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Renovasi Rumah Bapak Billy C. Darmawan"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 390,
+        "x": 794,
+        "y": 2852
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-billy-c-darmawan/",
+      "tag": "a",
+      "text": "Renovasi Rumah Bapak Billy C. Darmawan"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 400,
+        "x": 794,
+        "y": 2988
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "“Pengerjaan rapi, presisi dan juga sesuai dengan desain dan rencana awal. Hasilnya sangat memuaskan”"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 45,
+        "x": 822,
+        "y": 3096
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "tag": "a",
+      "text": "Bogor"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 3147
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-billy-c-darmawan/",
+      "tag": "a"
+    },
+    {
+      "alt": "Template Watermark 23 Bangun Kostan Skena Kost Bapak Ade",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 2667
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image entered litespeed-loaded",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2026/09/Template-Watermark_23.jpg.webp",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 2812
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 2860
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Bangun Kostan Skena Kost Bapak Ade"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 356,
+        "x": 794,
+        "y": 2859
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bangun-kostan-skena-kost-bapak-ade/",
+      "tag": "a",
+      "text": "Bangun Kostan Skena Kost Bapak Ade"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 45,
+        "x": 822,
+        "y": 3088
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "tag": "a",
+      "text": "Bogor"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 3139
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bangun-kostan-skena-kost-bapak-ade/",
+      "tag": "a"
+    },
+    {
+      "alt": "WM DEDE 03 Renovasi Rumah Bapak Dede",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 2670
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image entered litespeed-loaded",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-DEDE_03.jpg.webp",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 2815
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 2863
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Renovasi Rumah Bapak Dede"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 390,
+        "x": 794,
+        "y": 2862
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-dede/",
+      "tag": "a",
+      "text": "Renovasi Rumah Bapak Dede"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 45,
+        "x": 822,
+        "y": 3091
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "tag": "a",
+      "text": "Bogor"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 3142
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-dede/",
+      "tag": "a"
+    },
+    {
+      "alt": "WM ISYUNARI 01 Renovasi Rumah Bapak Isyunari",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 3340
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image entered litespeed-loaded",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-ISYUNARI_01.jpg.webp",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 3485
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 3533
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Renovasi Rumah Bapak Isyunari"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 390,
+        "x": 794,
+        "y": 3532
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-isyunari/",
+      "tag": "a",
+      "text": "Renovasi Rumah Bapak Isyunari"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 116,
+        "x": 822,
+        "y": 3761
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/jakarta-selatan/",
+      "tag": "a",
+      "text": "Jakarta Selatan"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 140,
+        "x": 949,
+        "y": 3761
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/tangerang-selatan/",
+      "tag": "a",
+      "text": "Tangerang Selatan"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 3812
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-isyunari/",
+      "tag": "a"
+    },
+    {
+      "alt": "WM DIANA 02 Renovasi Rumah Ibu Diana",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 4010
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image entered litespeed-loaded",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2026/07/WM-DIANA_02.jpg.webp",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 4155
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 4203
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Renovasi Rumah Ibu Diana"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 335,
+        "x": 794,
+        "y": 4202
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-ibu-diana/",
+      "tag": "a",
+      "text": "Renovasi Rumah Ibu Diana"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 400,
+        "x": 794,
+        "y": 4338
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "“Kalau saya ada kekurangan mereka langsung segera memperbaiki. Karena gak ada yang sempurna setiap kerjaan manusia, tapi buat ngebangunrumah.com saya kasih 9/10!”"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 4482
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-ibu-diana/",
+      "tag": "a"
+    },
+    {
+      "alt": "Template Watermark 13 Bangun Kontrakan Bapak Ignatius Tri Agung",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 4680
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 4825
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 159,
+        "w": 400,
+        "x": 794,
+        "y": 4873
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Bangun Kontrakan Bapak Ignatius Tri Agung"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 139,
+        "w": 302,
+        "x": 794,
+        "y": 4872
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bangun-kontrakan-bapak-ignatius-tri-agung/",
+      "tag": "a",
+      "text": "Bangun Kontrakan Bapak Ignatius Tri Agung"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 48,
+        "x": 822,
+        "y": 5101
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/depok/",
+      "tag": "a",
+      "text": "Depok"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 5152
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bangun-kontrakan-bapak-ignatius-tri-agung/",
+      "tag": "a"
+    },
+    {
+      "alt": "01 Pembangunan Ruko Bapak Barata Deka Nugraha",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 5350
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDI5IiBoZWlnaHQ9IjI1NjAiIHZpZXdCb3g9IjAgMCAxNDI5IDI1NjAiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 5495
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 159,
+        "w": 400,
+        "x": 794,
+        "y": 5543
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Pembangunan Ruko Bapak Barata Deka Nugraha"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 139,
+        "w": 337,
+        "x": 794,
+        "y": 5542
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/pembangunan-ruko-bapak-barata-deka-nugraha/",
+      "tag": "a",
+      "text": "Pembangunan Ruko Bapak Barata Deka Nugraha"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 48,
+        "x": 822,
+        "y": 5771
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/depok/",
+      "tag": "a",
+      "text": "Depok"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 5822
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/pembangunan-ruko-bapak-barata-deka-nugraha/",
+      "tag": "a"
+    },
+    {
+      "alt": "Template Watermark 02.jpg 1 Renovasi Rumah Bapak Steve",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 6020
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 6158
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 6206
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Renovasi Rumah Bapak Steve"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 390,
+        "x": 794,
+        "y": 6205
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-steve/",
+      "tag": "a",
+      "text": "Renovasi Rumah Bapak Steve"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 400,
+        "x": 794,
+        "y": 6341
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "“Secara keseluruhan okelah, renovasi rumah saya dikerjakan dengan cepat dan rapi. Terima kasih ngebangunrumah.com”"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 57,
+        "x": 822,
+        "y": 6449
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "tag": "a",
+      "text": "Jakarta"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 6500
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-steve/",
+      "tag": "a"
+    },
+    {
+      "alt": "Template Watermark 02 Bangun Rumah Bapak Catur",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 6690
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 6828
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 6876
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Bangun Rumah Bapak Catur"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 370,
+        "x": 794,
+        "y": 6875
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-catur/",
+      "tag": "a",
+      "text": "Bangun Rumah Bapak Catur"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 400,
+        "x": 794,
+        "y": 7011
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia conseuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Sed ut perspiciatis unde omnis iste natus error"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 57,
+        "x": 822,
+        "y": 7119
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "tag": "a",
+      "text": "Jakarta"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 7170
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-catur/",
+      "tag": "a"
+    },
+    {
+      "alt": "Rumah-Mewah",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 7360
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 7498
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 7546
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Bangun Rumah Bapak Basori"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 370,
+        "x": 794,
+        "y": 7545
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-basori/",
+      "tag": "a",
+      "text": "Bangun Rumah Bapak Basori"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 400,
+        "x": 794,
+        "y": 7681
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Template-Watermark_05 Template-Watermark_08 Template-Watermark-Recovered_08 Template-Watermark-Recovered_07 Template-Watermark-Recovered_16"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 57,
+        "x": 822,
+        "y": 7789
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "tag": "a",
+      "text": "Jakarta"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 7840
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-basori/",
+      "tag": "a"
+    },
+    {
+      "alt": "3D 2 2 1 Bangun Rumah Bapak Yoga",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 8030
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 8175
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 8223
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Bangun Rumah Bapak Yoga"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 370,
+        "x": 794,
+        "y": 8222
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-yoga/",
+      "tag": "a",
+      "text": "Bangun Rumah Bapak Yoga"
+    },
+    {
+      "box": {
+        "h": 52,
+        "w": 400,
+        "x": 794,
+        "y": 8358
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "hasil (7) hasil (4) hasil (9) proses (6) proses (3) hasil (5) spk"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 57,
+        "x": 822,
+        "y": 8451
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/jakarta/",
+      "tag": "a",
+      "text": "Jakarta"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 8502
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-yoga/",
+      "tag": "a"
+    },
+    {
+      "alt": "Sidik 01 1 Bangun Rumah Bapak Sidik Jaelani",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 8700
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 8838
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 8886
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Bangun Rumah Bapak Sidik Jaelani"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 370,
+        "x": 794,
+        "y": 8885
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-sidik-jaelani/",
+      "tag": "a",
+      "text": "Bangun Rumah Bapak Sidik Jaelani"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 400,
+        "x": 794,
+        "y": 9021
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Sidik_20 jasa bangun rumah bogor Sidik_18 Sidik_17 Sidik_16 Sidik_15 Sidik_14 Sidik_10 Sidik_09 Sidik_03 Sidik_05 Sidik_07 Sidik_08 Sidik_19 Sidik_18"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 66,
+        "x": 822,
+        "y": 9129
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/bandung/",
+      "tag": "a",
+      "text": "Bandung"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 9180
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bangun-rumah-bapak-sidik-jaelani/",
+      "tag": "a"
+    },
+    {
+      "alt": "WM GANJAR 01.jpg Renovasi Rumah Bapak Ganjar",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 9370
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjUiIGhlaWdodD0iNjI1IiB2aWV3Qm94PSIwIDAgNjI1IDYyNSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 9515
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 9563
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Renovasi Rumah Bapak Ganjar"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 390,
+        "x": 794,
+        "y": 9562
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/bapak-ganjar/",
+      "tag": "a",
+      "text": "Renovasi Rumah Bapak Ganjar"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 80,
+        "x": 822,
+        "y": 9791
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/tangerang/",
+      "tag": "a",
+      "text": "Tangerang"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 9842
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/bapak-ganjar/",
+      "tag": "a"
+    },
+    {
+      "alt": "030774c0 439c 49ac a094 612a523e444e Renovasi Rumah Bapak Afandi",
+      "box": {
+        "h": 620,
+        "w": 1290,
+        "x": 68,
+        "y": 10040
+      },
+      "class": "attachment-spaciaz-project size-spaciaz-project wp-post-image",
+      "color": "#4b4b4b",
+      "depth": 19,
+      "font": "18px 400",
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiIHZpZXdCb3g9IjAgMCAxMjU0IDEyNTQiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+",
+      "tag": "img"
+    },
+    {
+      "background": "#e4ed64",
+      "box": {
+        "h": 35,
+        "w": 112,
+        "x": 794,
+        "y": 10178
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "12px 600",
+      "href": "https://ngebangunrumah.com/project-status/completed/",
+      "tag": "a",
+      "text": "COMPLETED"
+    },
+    {
+      "box": {
+        "h": 113,
+        "w": 400,
+        "x": 794,
+        "y": 10226
+      },
+      "class": "project-title delta",
+      "color": "#000000",
+      "depth": 20,
+      "font": "36px 700",
+      "tag": "h4",
+      "text": "Renovasi Rumah Bapak Afandi"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 93,
+        "w": 390,
+        "x": 794,
+        "y": 10225
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "36px 700",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-afandi/",
+      "tag": "a",
+      "text": "Renovasi Rumah Bapak Afandi"
+    },
+    {
+      "box": {
+        "h": 78,
+        "w": 400,
+        "x": 794,
+        "y": 10361
+      },
+      "color": "#4b4b4b",
+      "depth": 21,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "“9/10! Karena sangat detail dan cukup terbantu dengan kinerja tim ngebangunrumah.com dari keamanan sampai ke kebersihan”"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 24,
+        "w": 45,
+        "x": 822,
+        "y": 10469
+      },
+      "color": "#000000",
+      "depth": 21,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/project-location/bogor/",
+      "tag": "a",
+      "text": "Bogor"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 50,
+        "w": 50,
+        "x": 1139,
+        "y": 10520
+      },
+      "class": "project-button",
+      "color": "#000000",
+      "depth": 21,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/projects/renovasi-rumah-bapak-afandi/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 937,
+        "w": 1425,
+        "x": 0,
+        "y": 10770
+      },
+      "color": "#4b4b4b",
+      "depth": 3,
+      "display": "block",
+      "font": "18px 400",
+      "id": "colophon",
+      "role": "contentinfo",
+      "tag": "footer"
+    },
+    {
+      "background": "#00000005",
+      "box": {
+        "h": 160,
+        "w": 160,
+        "x": 633,
+        "y": 11146
+      },
+      "class": "elementor-button-link elementor-button",
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "20px 700",
+      "href": "https://wa.me/6281211127446?text=",
+      "role": "button",
+      "tag": "a",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 80,
+        "w": 350,
+        "x": -380,
+        "y": 2639
+      },
+      "class": "custom-logo-link",
+      "color": "#000000",
+      "depth": 5,
+      "font": "18px 400",
+      "href": "https://ngebangunrumah.com/",
+      "tag": "a"
+    },
+    {
+      "alt": "PT Sans Sari Lestari",
+      "box": {
+        "h": 80,
+        "w": 348,
+        "x": -379,
+        "y": 2639
+      },
+      "class": "custom-logo entered litespeed-loaded",
+      "color": "#000000",
+      "depth": 6,
+      "font": "18px 400",
+      "src": "https://ngebangunrumah.com/wp-content/uploads/2025/03/cropped-logo-nr-black.webp",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 208,
+        "w": 1,
+        "x": -381,
+        "y": 2718
+      },
+      "class": "site-title",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "font": "36px 400",
+      "tag": "p",
+      "text": "PT Sans Sari Lestari"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 203,
+        "w": 109,
+        "x": -381,
+        "y": 2720
+      },
+      "color": "#000000",
+      "depth": 7,
+      "font": "36px 400",
+      "href": "https://ngebangunrumah.com/",
+      "tag": "a",
+      "text": "PT Sans Sari Lestari"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 27,
+        "w": 15,
+        "x": -35,
+        "y": 2635
+      },
+      "class": "mobile-nav-close",
+      "color": "#000000",
+      "depth": 4,
+      "font": "24px 400",
+      "href": "https://ngebangunrumah.com/portofolio/#",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 350,
+        "x": -380,
+        "y": 2734
+      },
+      "color": "#4b4b4b",
+      "depth": 5,
+      "display": "flex",
+      "flex": "row",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 266,
+        "w": 410,
+        "x": -410,
+        "y": 2762
+      },
+      "class": "mobile-menu-tab mobile-navigation mobile-pages-menu active",
+      "color": "#4b4b4b",
+      "depth": 4,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 236,
+        "w": 350,
+        "x": -380,
+        "y": 2777
+      },
+      "class": "menu",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "display": "block",
+      "font": "18px 400",
+      "id": "menu-main-menu",
+      "tag": "ul"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 47,
+        "w": 350,
+        "x": -380,
+        "y": 2777
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 47,
+        "w": 350,
+        "x": -380,
+        "y": 2824
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 47,
+        "w": 350,
+        "x": -380,
+        "y": 2871
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 47,
+        "w": 350,
+        "x": -380,
+        "y": 2918
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "background": "#ffffff00",
+      "box": {
+        "h": 47,
+        "w": 350,
+        "x": -380,
+        "y": 2965
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "16px 600",
+      "href": "https://ngebangunrumah.com/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1136,
+        "y": 3468
+      },
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "18px 400",
+      "tag": "svg"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 11707,
+    "w": 1425
+  },
+  "sign_in_page": true,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "Beranda Tentang Kami Layanan Kami Portofolio FAQ Layanan Konsultasi: 081211127446 Portofolio Home Portofolio COMPLETED Bangun Rumah Ibu Rani Ramadhanti “Respon dari Pihak ngebangunrumah.com sangat Cepat, dan sangat Responsif” Bogor COMPLETED Renovasi Rumah Bapak Billy C. Darmawan “Pengerjaan rapi, presisi dan juga sesuai dengan desain dan rencana awal. Hasilnya sangat memuaskan” Bogor COMPLETED Bangun Kostan Skena Kost Bapak Ade Bogor COMPLETED Renovasi Rumah Bapak Dede Bogor COMPLETED Renovasi Rumah Bapak Isyunari Jakarta Selatan Tangerang Selatan COMPLETED Renovasi Rumah Ibu Diana “Kalau saya ada kekurangan mereka langsung segera memperbaiki. Karena gak ada yang sempurna setiap kerjaan manusia, tapi buat ngebangunrumah.com saya kasih 9/10!” COMPLETED Bangun Kontrakan Bapak Ignatius Tri Agung Depok COMPLETED Pembangunan Ruko Bapak Barata Deka Nugraha Depok COMPLETED Renovasi Rumah Bapak Steve “Secara keseluruhan okelah, renovasi rumah saya dikerjakan dengan cepat dan rapi. Terima kasih ngebangunrumah.com” Jakarta COMPLETED Bangun Rumah Bapak Catur Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia conseuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloreue laudantium, totam rem aperiam Jakarta COMPLETED Bangun Rumah Bapak Basori Template-Watermark_05 Template-Watermark_08 Template-Watermark-Recovered_08 Template-Watermark-Recovered_07 Template-Watermark-Recovered_16 Jakarta COMPLETED Bangun Rumah Bapak Yoga hasil (7) hasil (4) hasil (9) proses (6) proses (3) hasil (5) spk Jakarta COMPLETED Bangun Rumah Bapak Sidik Jaelani Sidik_20 jasa bangun rumah bogor Sidik_18 Sidik_17 Sidik_16 Sidik_15 Sidik_14 Sidik_10 Sidik_09 Sidik_03 Sidik_05 Sidik_07 Sidik_08 Sidik_19 Sidik_18 Bandung COMPLETED Renovasi Rumah Bapak Ganjar Tangerang COMPLETED Renovasi Rumah Bapak Afandi “9/10! Karena sangat detail dan cukup terbantu dengan kinerja tim ngebangunrumah.com dari keamanan sampai ke kebersihan” Bogor Dapatkan Konsultasi Gratis PT Sans Sari Lestari Main Menu Main Menu Beranda Tentang Kami Layanan Kami Portofolio FAQ Konsultasi Via Whatsapp",
+  "title": "Portofolio - PT Sans Sari Lestari",
+  "unreadable_stylesheets": 0,
+  "url": "https://ngebangunrumah.com/portofolio/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

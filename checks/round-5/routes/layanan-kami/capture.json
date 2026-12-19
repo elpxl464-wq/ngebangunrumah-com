@@ -1,0 +1,3433 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 1,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 3
+    },
+    "lang": "id",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "background_images": [],
+    "fonts": [
+      "https://fonts.googleapis.com/css2"
+    ],
+    "images": [],
+    "inline_scripts": 0,
+    "requests": [
+      {
+        "bytes": 0,
+        "type": "link",
+        "url": "https://api.fontshare.com/v2/css"
+      },
+      {
+        "bytes": 1118,
+        "type": "link",
+        "url": "https://fonts.googleapis.com/css2"
+      },
+      {
+        "bytes": 2989,
+        "type": "script",
+        "url": "http://127.0.0.1:53721/assets/layananKami-B6p7kRou.js"
+      },
+      {
+        "bytes": 181248,
+        "type": "other",
+        "url": "http://127.0.0.1:53721/assets/SiteChrome-DAOxus3a.js"
+      },
+      {
+        "bytes": 646,
+        "type": "other",
+        "url": "http://127.0.0.1:53721/assets/circle-check-DfkIJeO2.js"
+      },
+      {
+        "bytes": 638,
+        "type": "other",
+        "url": "http://127.0.0.1:53721/assets/arrow-right-3t6PT-cG.js"
+      },
+      {
+        "bytes": 8619,
+        "type": "other",
+        "url": "http://127.0.0.1:53721/assets/CalculatorSection-j2_9rUcl.js"
+      },
+      {
+        "bytes": 31528,
+        "type": "link",
+        "url": "http://127.0.0.1:53721/assets/SiteChrome-CHgrh5Cm.css"
+      },
+      {
+        "bytes": 712,
+        "type": "other",
+        "url": "http://127.0.0.1:53721/favicon.svg"
+      },
+      {
+        "bytes": 896,
+        "type": "other",
+        "url": "http://127.0.0.1:53721/favicon.ico"
+      }
+    ],
+    "scripts": [
+      "http://127.0.0.1:53721/assets/layananKami-B6p7kRou.js"
+    ],
+    "stylesheets": [
+      "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700,800&display=swap",
+      "https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap",
+      "http://127.0.0.1:53721/assets/SiteChrome-CHgrh5Cm.css"
+    ]
+  },
+  "breakpoints": [
+    {
+      "count": 1,
+      "px": 640,
+      "query": "max-width 640px"
+    },
+    {
+      "count": 1,
+      "px": 960,
+      "query": "max-width 960px"
+    },
+    {
+      "count": 1,
+      "px": 1180,
+      "query": "max-width 1180px"
+    }
+  ],
+  "design": {
+    "backgrounds": [
+      {
+        "count": 20,
+        "value": "#ffffff"
+      },
+      {
+        "count": 9,
+        "value": "#f6f3ec"
+      },
+      {
+        "count": 8,
+        "value": "#e4ed64"
+      },
+      {
+        "count": 4,
+        "value": "#d4a506"
+      },
+      {
+        "count": 4,
+        "value": "#000000"
+      },
+      {
+        "count": 2,
+        "value": "#1b1f12"
+      },
+      {
+        "count": 1,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 1,
+        "value": "#101720"
+      },
+      {
+        "count": 1,
+        "value": "#1e2226d9"
+      },
+      {
+        "count": 1,
+        "value": "#22c15e"
+      }
+    ],
+    "css_variables": {
+      "--accent": "#000000",
+      "--background": "#ffffff",
+      "--background-light": "#f6f3ec",
+      "--background-soft": "#fbfbfa",
+      "--border": "#e0e0e0",
+      "--border-subtle": "rgba(0, 0, 0, .08)",
+      "--container-main": "1730px",
+      "--container-narrow": "1290px",
+      "--container-wide": "1730px",
+      "--danger": "#dc2626",
+      "--danger-bg": "#fef2f2",
+      "--dark": "#000000",
+      "--dark-olive": "#1b1f12",
+      "--dark-surface": "#14170f",
+      "--ease": "cubic-bezier(.22, 1, .36, 1)",
+      "--font-display": "\"Switzer\", \"Inter\", sans-serif",
+      "--font-sans": "\"Switzer\", \"Inter\", HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "--font-serif": "\"Cinzel\", Georgia, serif",
+      "--gold": "#dfad06",
+      "--gold-deep": "#d4a506",
+      "--gold-warm": "#d9ac12",
+      "--gutter": "20px",
+      "--primary": "#e4ed64",
+      "--primary-hover": "#cdd55a",
+      "--radius-full": "9999px",
+      "--radius-lg": "30px",
+      "--radius-md": "20px",
+      "--radius-pill": "80px",
+      "--radius-section-bottom": "0 0 50px 50px",
+      "--radius-section-top": "50px 50px 0 0",
+      "--radius-sm": "5px",
+      "--shadow-card": "0 10px 35px rgba(0, 0, 0, .05)",
+      "--shadow-card-hover": "0 18px 45px rgba(0, 0, 0, .1)",
+      "--shadow-float": "0 10px 28px rgba(34, 193, 94, .35)",
+      "--shadow-header": "0 0 50px rgba(0, 0, 0, .1)",
+      "--success": "#15803d",
+      "--success-bg": "#f0fdf4",
+      "--surface-tint": "rgba(0, 0, 0, .03)",
+      "--text": "#4b4b4b",
+      "--text-dark": "#000000",
+      "--text-light": "#8a8a8a",
+      "--whatsapp": "#22c15e",
+      "--whatsapp-hover": "#1ca850",
+      "--white": "#ffffff",
+      "--white-muted": "rgba(255, 255, 255, .72)"
+    },
+    "font_faces": [
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Switzer",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Switzer",
+        "status": "loaded",
+        "style": "normal",
+        "weight": "800"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Cinzel",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "400"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "500"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "600"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "style": "normal",
+        "weight": "700"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 36,
+        "value": "14px"
+      },
+      {
+        "count": 20,
+        "value": "15px"
+      },
+      {
+        "count": 15,
+        "value": "13px"
+      },
+      {
+        "count": 7,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 3,
+        "value": "25px"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "90px"
+      },
+      {
+        "count": 1,
+        "value": "33.6px"
+      },
+      {
+        "count": 1,
+        "value": "41.6px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 47,
+        "value": "700"
+      },
+      {
+        "count": 45,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 89,
+        "value": "Switzer, Inter, HelveticaNeue-Light, \"Helvetica Neue Light\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      },
+      {
+        "count": 16,
+        "value": "Switzer, Inter, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 6,
+        "value": "1730px"
+      },
+      {
+        "count": 2,
+        "value": "680px"
+      },
+      {
+        "count": 1,
+        "value": "720px"
+      },
+      {
+        "count": 1,
+        "value": "520px"
+      },
+      {
+        "count": 1,
+        "value": "340px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 11,
+        "value": "80px"
+      },
+      {
+        "count": 10,
+        "value": "50%"
+      },
+      {
+        "count": 9,
+        "value": "30px"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "0px 0px 0px 24px"
+      },
+      {
+        "count": 1,
+        "value": "50px 50px 0px 0px"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "0px 0px 60px 60px"
+      }
+    ],
+    "shadows": [
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.1) 0px 0px 50px 0px"
+      },
+      {
+        "count": 1,
+        "value": "rgba(34, 193, 94, 0.35) 0px 10px 28px 0px"
+      }
+    ],
+    "spacing": [
+      {
+        "count": 58,
+        "value": "8px"
+      },
+      {
+        "count": 40,
+        "value": "16px"
+      },
+      {
+        "count": 39,
+        "value": "6px"
+      },
+      {
+        "count": 34,
+        "value": "10px"
+      },
+      {
+        "count": 30,
+        "value": "12px"
+      },
+      {
+        "count": 24,
+        "value": "14px"
+      },
+      {
+        "count": 23,
+        "value": "28px"
+      },
+      {
+        "count": 13,
+        "value": "30px"
+      },
+      {
+        "count": 12,
+        "value": "22px"
+      },
+      {
+        "count": 11,
+        "value": "20px"
+      },
+      {
+        "count": 8,
+        "value": "26px"
+      },
+      {
+        "count": 8,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "15px"
+      },
+      {
+        "count": 6,
+        "value": "100px"
+      },
+      {
+        "count": 6,
+        "value": "32px"
+      },
+      {
+        "count": 5,
+        "value": "48px"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "36px"
+      },
+      {
+        "count": 3,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "42px"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "150px"
+      },
+      {
+        "count": 1,
+        "value": "96px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 55,
+        "value": "#000000"
+      },
+      {
+        "count": 17,
+        "value": "#ffffff99"
+      },
+      {
+        "count": 10,
+        "value": "#4b4b4b"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 6,
+        "value": "#e4ed64"
+      },
+      {
+        "count": 4,
+        "value": "#ffffffbf"
+      },
+      {
+        "count": 3,
+        "value": "#1b1f12"
+      },
+      {
+        "count": 1,
+        "value": "#d4a506"
+      },
+      {
+        "count": 1,
+        "value": "#8a8a8a"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffb8"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffc7"
+      }
+    ]
+  },
+  "forms": [
+    {
+      "action": "",
+      "fields": [
+        {
+          "label": "Nama Anda *",
+          "name": "",
+          "placeholder": "Contoh: Budi Santoso",
+          "required": true,
+          "tag": "input",
+          "type": "text"
+        },
+        {
+          "label": "No WhatsApp *",
+          "name": "",
+          "placeholder": "Contoh: 0812xxxxxxxx",
+          "required": true,
+          "tag": "input",
+          "type": "tel"
+        },
+        {
+          "label": "Lokasi Proyek *",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "select",
+          "type": "select-one"
+        },
+        {
+          "label": "Layanan Dibutuhkan *",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "select",
+          "type": "select-one"
+        },
+        {
+          "label": "Jenis Bangunan *",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "select",
+          "type": "select-one"
+        },
+        {
+          "label": "Sudah Memiliki Desain?",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "select",
+          "type": "select-one"
+        },
+        {
+          "label": "Luas Total (P × L)",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "select",
+          "type": "select-one"
+        },
+        {
+          "label": "Jumlah Lantai",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "select",
+          "type": "select-one"
+        },
+        {
+          "label": "Tuliskan Keinginan Anda",
+          "name": "",
+          "placeholder": "Ceritakan konsep rumah, jumlah kamar, atau target waktu pengerjaan...",
+          "required": false,
+          "tag": "textarea",
+          "type": "textarea"
+        },
+        {
+          "label": "",
+          "name": "",
+          "placeholder": "",
+          "required": false,
+          "tag": "button",
+          "type": "submit"
+        }
+      ],
+      "method": "get"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Layanan Kami"
+    },
+    {
+      "level": 2,
+      "text": "Solusi Konstruksi Lengkap dari Konsep hingga Serah Terima"
+    },
+    {
+      "level": 3,
+      "text": "Bangun Rumah"
+    },
+    {
+      "level": 3,
+      "text": "Design Arsitek"
+    },
+    {
+      "level": 3,
+      "text": "Renovasi Rumah"
+    },
+    {
+      "level": 2,
+      "text": "Alur Pengerjaan Terstruktur"
+    },
+    {
+      "level": 3,
+      "text": "Konsultasi"
+    },
+    {
+      "level": 3,
+      "text": "Survei Gratis"
+    },
+    {
+      "level": 3,
+      "text": "Design / RAB"
+    },
+    {
+      "level": 3,
+      "text": "Perjanjian"
+    },
+    {
+      "level": 3,
+      "text": "Pelaksanaan"
+    },
+    {
+      "level": 2,
+      "text": "Kalkulator Konstruksi"
+    },
+    {
+      "level": 2,
+      "text": "Tanpa drama, hasil sesuai ekspektasi"
+    },
+    {
+      "level": 3,
+      "text": "MAIN MENU"
+    },
+    {
+      "level": 3,
+      "text": "LAYANAN"
+    },
+    {
+      "level": 3,
+      "text": "HUBUNGI KAMI"
+    }
+  ],
+  "health": {
+    "errors": [],
+    "failed_requests": []
+  },
+  "lang": "id",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              20
+            ],
+            "w": 1365,
+            "x": 30
+          },
+          "h": 75,
+          "pad": [
+            0,
+            30,
+            0,
+            30
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 22
+        },
+        {
+          "gap": 24,
+          "h": 35,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 529,
+          "y": 42
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1425,
+            "x": 0
+          },
+          "h": 3036,
+          "heading": "Layanan Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 5,
+          "tag": "main",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1425,
+            "x": 0
+          },
+          "h": 440,
+          "heading": "Layanan Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1425,
+            "x": 0
+          },
+          "h": 1257,
+          "heading": "Solusi Konstruksi Lengkap dari Konsep hingga Serah Terima",
+          "pad": [
+            100,
+            0,
+            100,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 1425,
+          "y": 390
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 794,
+          "heading": "Bangun Rumah",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 438,
+          "y": 753
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 794,
+          "heading": "Design Arsitek",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 438,
+          "y": 753
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 794,
+          "heading": "Renovasi Rumah",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 438,
+          "y": 753
+        },
+        {
+          "background": "#f6f3ec",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1425,
+            "x": 0
+          },
+          "h": 578,
+          "heading": "Alur Pengerjaan Terstruktur",
+          "pad": [
+            100,
+            0,
+            100,
+            0
+          ],
+          "per_row": 5,
+          "tag": "section",
+          "w": 1425,
+          "y": 1647
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 1425,
+            "x": 0
+          },
+          "h": 811,
+          "heading": "Kalkulator Konstruksi",
+          "pad": [
+            100,
+            0,
+            100,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 1425,
+          "y": 2225
+        },
+        {
+          "background": "#101720",
+          "h": 1030,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 4,
+          "tag": "footer",
+          "w": 1425,
+          "y": 3036
+        },
+        {
+          "h": 262,
+          "heading": "MAIN MENU",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 249,
+          "y": 3664
+        }
+      ],
+      "page_h": 4066,
+      "page_w": 1425,
+      "type": {
+        "body": 18,
+        "h1": 90,
+        "h2": 40,
+        "h3": 25
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              20
+            ],
+            "w": 693,
+            "x": 30
+          },
+          "h": 74,
+          "pad": [
+            0,
+            30,
+            0,
+            30
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 753,
+          "y": 22
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 4718,
+          "heading": "Layanan Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 440,
+          "heading": "Layanan Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 753,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 2152,
+          "heading": "Solusi Konstruksi Lengkap dari Konsep hingga Serah Terima",
+          "pad": [
+            100,
+            0,
+            100,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 753,
+          "y": 390
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 812,
+          "heading": "Bangun Rumah",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 334,
+          "y": 784
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 812,
+          "heading": "Design Arsitek",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 334,
+          "y": 784
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 820,
+          "heading": "Renovasi Rumah",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 334,
+          "y": 1622
+        },
+        {
+          "background": "#f6f3ec",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 855,
+          "heading": "Alur Pengerjaan Terstruktur",
+          "pad": [
+            100,
+            0,
+            100,
+            0
+          ],
+          "per_row": 3,
+          "tag": "section",
+          "w": 753,
+          "y": 2542
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              30,
+              30
+            ],
+            "w": 753,
+            "x": 0
+          },
+          "h": 1321,
+          "heading": "Kalkulator Konstruksi",
+          "pad": [
+            100,
+            0,
+            100,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 753,
+          "y": 3397
+        },
+        {
+          "background": "#101720",
+          "h": 1228,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 753,
+          "y": 4718
+        },
+        {
+          "h": 262,
+          "heading": "MAIN MENU",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 327,
+          "y": 5282
+        }
+      ],
+      "page_h": 5946,
+      "page_w": 753,
+      "type": {
+        "body": 18,
+        "h1": 64,
+        "h2": 40,
+        "h3": 25
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              18,
+              12
+            ],
+            "w": 366,
+            "x": 12
+          },
+          "h": 64,
+          "pad": [
+            0,
+            12,
+            0,
+            12
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 390,
+          "y": 12
+        },
+        {
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 6430,
+          "heading": "Layanan Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "main",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "background": "#1b1f12",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 440,
+          "heading": "Layanan Kami",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 2905,
+          "heading": "Solusi Konstruksi Lengkap dari Konsep hingga Serah Terima",
+          "pad": [
+            52,
+            0,
+            100,
+            0
+          ],
+          "per_row": 2,
+          "tag": "section",
+          "w": 390,
+          "y": 390
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 753,
+          "heading": "Bangun Rumah",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 350,
+          "y": 815
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 776,
+          "heading": "Design Arsitek",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 350,
+          "y": 1595
+        },
+        {
+          "background": "#f6f3ec",
+          "h": 798,
+          "heading": "Renovasi Rumah",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 350,
+          "y": 2397
+        },
+        {
+          "background": "#f6f3ec",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 1361,
+          "heading": "Alur Pengerjaan Terstruktur",
+          "pad": [
+            64,
+            0,
+            64,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 3295
+        },
+        {
+          "background": "#ffffff",
+          "column": {
+            "max_w": 1730,
+            "pad": [
+              20,
+              20
+            ],
+            "w": 390,
+            "x": 0
+          },
+          "h": 1774,
+          "heading": "Kalkulator Konstruksi",
+          "pad": [
+            64,
+            0,
+            64,
+            0
+          ],
+          "per_row": 1,
+          "tag": "section",
+          "w": 390,
+          "y": 4656
+        },
+        {
+          "background": "#101720",
+          "h": 1739,
+          "heading": "Tanpa drama, hasil sesuai ekspektasi",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "footer",
+          "w": 390,
+          "y": 6430
+        },
+        {
+          "h": 262,
+          "heading": "MAIN MENU",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 330,
+          "y": 7265
+        }
+      ],
+      "page_h": 8169,
+      "page_w": 390,
+      "type": {
+        "body": 18,
+        "h1": 42,
+        "h2": 32,
+        "h3": 25
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "http://127.0.0.1:53721/",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "href": "http://127.0.0.1:53721/",
+      "text": "Beranda"
+    },
+    {
+      "href": "http://127.0.0.1:53721/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "http://127.0.0.1:53721/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "http://127.0.0.1:53721/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "http://127.0.0.1:53721/admin/",
+      "text": "Admin"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi.",
+      "text": "085888888"
+    },
+    {
+      "href": "http://127.0.0.1:53721/",
+      "text": "Home"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20tertarik%20dengan%20layanan%20Bangun%20Rumah.",
+      "text": "Konsultasi Bangun Rumah"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20tertarik%20dengan%20layanan%20Design%20Arsitek.",
+      "text": "Konsultasi Design Arsitek"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20tertarik%20dengan%20layanan%20Renovasi%20Rumah.",
+      "text": "Konsultasi Renovasi Rumah"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20mendapatkan%20konsultasi%20gratis.",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "href": "http://127.0.0.1:53721/",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "href": "http://127.0.0.1:53721/",
+      "text": "Beranda"
+    },
+    {
+      "href": "http://127.0.0.1:53721/tentang-kami/",
+      "text": "Tentang Kami"
+    },
+    {
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "text": "Layanan Kami"
+    },
+    {
+      "href": "http://127.0.0.1:53721/portofolio/",
+      "text": "Portofolio"
+    },
+    {
+      "href": "http://127.0.0.1:53721/faq/",
+      "text": "FAQ"
+    },
+    {
+      "href": "http://127.0.0.1:53721/admin/",
+      "text": "Panel Admin"
+    },
+    {
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "text": "Bangun Rumah"
+    },
+    {
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "text": "Design Arsitek"
+    },
+    {
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "text": "Renovasi Rumah"
+    },
+    {
+      "href": "http://127.0.0.1:53721/portofolio/",
+      "text": "Portofolio Proyek"
+    },
+    {
+      "href": "http://127.0.0.1:53721/#kalkulator",
+      "text": "Kalkulator Harga"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "085888888"
+    },
+    {
+      "href": "http://127.0.0.1:53721/faq/",
+      "text": "Kebijakan & Ketentuan"
+    },
+    {
+      "href": "http://127.0.0.1:53721/admin/",
+      "text": "Kelola Proyek (Admin)"
+    },
+    {
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "text": "Konsultasi Via WhatsApp"
+    }
+  ],
+  "meta": {
+    "description": "Layanan lengkap MAZID KONTRAKTOR: Bangun Rumah, Design Arsitek, Renovasi Rumah, hingga Interior & Eksterior.",
+    "icons": [
+      "http://127.0.0.1:53721/favicon.ico",
+      "http://127.0.0.1:53721/favicon.svg"
+    ],
+    "og_image": "",
+    "og_title": "",
+    "theme_color": ""
+  },
+  "outline": [
+    {
+      "box": {
+        "h": 75,
+        "w": 1425,
+        "x": 0,
+        "y": 22
+      },
+      "class": "site-header",
+      "color": "#4b4b4b",
+      "depth": 3,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 130,
+        "x": 60,
+        "y": 41
+      },
+      "class": "brand-link",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "font": "18px 400",
+      "href": "http://127.0.0.1:53721/",
+      "tag": "a",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "box": {
+        "h": 38,
+        "w": 38,
+        "x": 60,
+        "y": 41
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 529,
+        "x": 243,
+        "y": 42
+      },
+      "class": "header-nav",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "display": "flex",
+      "flex": "row",
+      "font": "18px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 55,
+        "x": 243,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:53721/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 89,
+        "x": 322,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:53721/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 91,
+        "x": 435,
+        "y": 42
+      },
+      "class": "nav-link active",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 62,
+        "x": 550,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:53721/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 27,
+        "x": 636,
+        "y": 42
+      },
+      "class": "nav-link",
+      "color": "#000000",
+      "depth": 7,
+      "font": "14px 600",
+      "href": "http://127.0.0.1:53721/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 35,
+        "w": 85,
+        "x": 687,
+        "y": 42
+      },
+      "class": "nav-link nav-link-admin",
+      "color": "#000000",
+      "depth": 7,
+      "font": "13px 600",
+      "href": "http://127.0.0.1:53721/admin/",
+      "tag": "a",
+      "text": "Admin"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 700,
+        "y": 53
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "13px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 45,
+        "w": 137,
+        "x": 1238,
+        "y": 37
+      },
+      "class": "phone-pill",
+      "color": "#4b4b4b",
+      "depth": 6,
+      "font": "14px 600",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi.",
+      "tag": "a",
+      "text": "085888888"
+    },
+    {
+      "box": {
+        "h": 14,
+        "w": 14,
+        "x": 1259,
+        "y": 53
+      },
+      "color": "#4b4b4b",
+      "depth": 7,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 3036,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#4b4b4b",
+      "depth": 3,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "main"
+    },
+    {
+      "background": "#1b1f12",
+      "box": {
+        "h": 440,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "class": "page-hero",
+      "color": "#ffffff",
+      "depth": 4,
+      "display": "flex",
+      "flex": "row",
+      "font": "18px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 440,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 92,
+        "w": 1365,
+        "x": 30,
+        "y": 213
+      },
+      "class": "page-hero-title",
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "90px 700",
+      "tag": "h1",
+      "text": "Layanan Kami"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 1365,
+        "x": 30,
+        "y": 321
+      },
+      "class": "breadcrumb",
+      "color": "#ffffff99",
+      "depth": 7,
+      "display": "flex",
+      "flex": "row",
+      "font": "14px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 38,
+        "x": 30,
+        "y": 321
+      },
+      "color": "#ffffff99",
+      "depth": 8,
+      "font": "14px 400",
+      "href": "http://127.0.0.1:53721/",
+      "tag": "a",
+      "text": "Home"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 1257,
+        "w": 1425,
+        "x": 0,
+        "y": 390
+      },
+      "class": "rounded-sheet",
+      "color": "#4b4b4b",
+      "depth": 4,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 92,
+        "w": 720,
+        "x": 30,
+        "y": 538
+      },
+      "class": "section-heading",
+      "color": "#000000",
+      "depth": 7,
+      "font": "40px 700",
+      "tag": "h2",
+      "text": "Solusi Konstruksi Lengkap dari Konsep hingga Serah Terima"
+    },
+    {
+      "box": {
+        "h": 61,
+        "w": 720,
+        "x": 30,
+        "y": 644
+      },
+      "color": "#8a8a8a",
+      "depth": 7,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Kami melayani pembangunan rumah tinggal baru, desain arsitektur menyeluruh, serta renovasi sebagian maupun total dengan standar kerja profesional dan biaya transparan."
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 794,
+        "w": 438,
+        "x": 30,
+        "y": 753
+      },
+      "class": "service-card service-card-light",
+      "color": "#000000",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 327,
+        "w": 436,
+        "x": 31,
+        "y": 754
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 380,
+        "x": 59,
+        "y": 1109
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "25px 700",
+      "tag": "h3",
+      "text": "Bangun Rumah"
+    },
+    {
+      "box": {
+        "h": 149,
+        "w": 380,
+        "x": 59,
+        "y": 1151
+      },
+      "color": "#4b4b4b",
+      "depth": 9,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Wujudkan properti impian Anda mulai dari rumah tinggal, kostan, hingga area komersial. Tim ahli kami siap memberikan hasil konstruksi premium yang kokoh, estetis, dan selesai tepat waktu. Konsultasika"
+    },
+    {
+      "box": {
+        "h": 116,
+        "w": 380,
+        "x": 59,
+        "y": 1318
+      },
+      "class": "service-card-features",
+      "color": "#000000",
+      "depth": 9,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 59,
+        "y": 1322
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 59,
+        "y": 1353
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 59,
+        "y": 1384
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 59,
+        "y": 1415
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#d4a506",
+      "box": {
+        "h": 54,
+        "w": 269,
+        "x": 59,
+        "y": 1464
+      },
+      "class": "btn-gold",
+      "color": "#000000",
+      "depth": 9,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20tertarik%20dengan%20layanan%20Bangun%20Rumah.",
+      "tag": "a",
+      "text": "Konsultasi Bangun Rumah"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 293,
+        "y": 1483
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 794,
+        "w": 438,
+        "x": 494,
+        "y": 753
+      },
+      "class": "service-card service-card-light",
+      "color": "#000000",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 327,
+        "w": 436,
+        "x": 495,
+        "y": 754
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 380,
+        "x": 523,
+        "y": 1109
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "25px 700",
+      "tag": "h3",
+      "text": "Design Arsitek"
+    },
+    {
+      "box": {
+        "h": 149,
+        "w": 380,
+        "x": 523,
+        "y": 1151
+      },
+      "color": "#4b4b4b",
+      "depth": 9,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Transformasikan visi Anda menjadi arsitektur nyata yang ikonik, modern, dan inovatif serta terencana dengan matang. Kami mengedepankan efisiensi ruang tanpa mengesampingkan keindahan desain sebagai so"
+    },
+    {
+      "box": {
+        "h": 116,
+        "w": 380,
+        "x": 523,
+        "y": 1318
+      },
+      "class": "service-card-features",
+      "color": "#000000",
+      "depth": 9,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 523,
+        "y": 1322
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 523,
+        "y": 1353
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 523,
+        "y": 1384
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 523,
+        "y": 1415
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#d4a506",
+      "box": {
+        "h": 54,
+        "w": 266,
+        "x": 523,
+        "y": 1464
+      },
+      "class": "btn-gold",
+      "color": "#000000",
+      "depth": 9,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20tertarik%20dengan%20layanan%20Design%20Arsitek.",
+      "tag": "a",
+      "text": "Konsultasi Design Arsitek"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 754,
+        "y": 1483
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 794,
+        "w": 438,
+        "x": 957,
+        "y": 753
+      },
+      "class": "service-card service-card-light",
+      "color": "#000000",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 327,
+        "w": 436,
+        "x": 958,
+        "y": 754
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 29,
+        "w": 380,
+        "x": 986,
+        "y": 1109
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "25px 700",
+      "tag": "h3",
+      "text": "Renovasi Rumah"
+    },
+    {
+      "box": {
+        "h": 149,
+        "w": 380,
+        "x": 986,
+        "y": 1151
+      },
+      "color": "#4b4b4b",
+      "depth": 9,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Ubah hunian lama menjadi ruang hidup baru yang fungsional dan penuh estetika. Kami menghadirkan solusi cerdas dengan kualitas material unggul dan pengerjaan yang mendetail demi kenyamanan keluarga And"
+    },
+    {
+      "box": {
+        "h": 116,
+        "w": 380,
+        "x": 986,
+        "y": 1318
+      },
+      "class": "service-card-features",
+      "color": "#000000",
+      "depth": 9,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 986,
+        "y": 1322
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 986,
+        "y": 1353
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 986,
+        "y": 1384
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 986,
+        "y": 1415
+      },
+      "color": "#000000",
+      "depth": 11,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#d4a506",
+      "box": {
+        "h": 54,
+        "w": 280,
+        "x": 986,
+        "y": 1464
+      },
+      "class": "btn-gold",
+      "color": "#000000",
+      "depth": 9,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20tertarik%20dengan%20layanan%20Renovasi%20Rumah.",
+      "tag": "a",
+      "text": "Konsultasi Renovasi Rumah"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 1232,
+        "y": 1483
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 578,
+        "w": 1425,
+        "x": 0,
+        "y": 1647
+      },
+      "class": "section-cream",
+      "color": "#4b4b4b",
+      "depth": 4,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 680,
+        "x": 373,
+        "y": 1795
+      },
+      "class": "section-heading",
+      "color": "#000000",
+      "depth": 7,
+      "font": "40px 700",
+      "tag": "h2",
+      "text": "Alur Pengerjaan Terstruktur"
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 94,
+        "x": 112,
+        "y": 1974
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "Konsultasi"
+    },
+    {
+      "box": {
+        "h": 65,
+        "w": 211,
+        "x": 53,
+        "y": 2009
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Anda dapat berkonsultasi bersama tim kami melalui layanan online ataupun offline."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 115,
+        "x": 378,
+        "y": 1974
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "Survei Gratis"
+    },
+    {
+      "box": {
+        "h": 65,
+        "w": 211,
+        "x": 330,
+        "y": 2009
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Anda membuat janji bersama kami untuk pelaksanaan kegiatan survei dan pengukuran lokasi."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 115,
+        "x": 655,
+        "y": 1974
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "Design / RAB"
+    },
+    {
+      "box": {
+        "h": 87,
+        "w": 211,
+        "x": 607,
+        "y": 2009
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Kami menyusun perencanaan gambar kerja dan Rencana Anggaran Biaya secara transparan."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 90,
+        "x": 944,
+        "y": 1974
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "Perjanjian"
+    },
+    {
+      "box": {
+        "h": 65,
+        "w": 211,
+        "x": 884,
+        "y": 2009
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Pada tahap ini klien dan tim kami bersepakat untuk berkerjasama melalui SPK resmi."
+    },
+    {
+      "box": {
+        "h": 23,
+        "w": 116,
+        "x": 1208,
+        "y": 1974
+      },
+      "color": "#000000",
+      "depth": 8,
+      "font": "20px 700",
+      "tag": "h3",
+      "text": "Pelaksanaan"
+    },
+    {
+      "box": {
+        "h": 65,
+        "w": 211,
+        "x": 1161,
+        "y": 2009
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Tim memulai pelaksanaan kerja sesuai SPK dan jadwal hingga serah terima kunci dan garansi."
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 811,
+        "w": 1425,
+        "x": 0,
+        "y": 2225
+      },
+      "class": "section-white",
+      "color": "#4b4b4b",
+      "depth": 4,
+      "display": "block",
+      "font": "18px 400",
+      "id": "kalkulator",
+      "tag": "section"
+    },
+    {
+      "box": {
+        "h": 13,
+        "w": 13,
+        "x": 46,
+        "y": 2334
+      },
+      "color": "#000000",
+      "depth": 9,
+      "font": "12px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 593,
+        "x": 30,
+        "y": 2372
+      },
+      "class": "section-heading",
+      "color": "#000000",
+      "depth": 8,
+      "font": "40px 700",
+      "tag": "h2",
+      "text": "Kalkulator Konstruksi"
+    },
+    {
+      "box": {
+        "h": 82,
+        "w": 593,
+        "x": 30,
+        "y": 2432
+      },
+      "color": "#4b4b4b",
+      "depth": 8,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Hitung gambaran awal kebutuhan biaya bangun, renovasi, atau desain arsitek Anda secara cepat, lalu diskusikan rincian RAB bersama tim ahli MAZID KONTRAKTOR."
+    },
+    {
+      "box": {
+        "h": 40,
+        "w": 545,
+        "x": 54,
+        "y": 2652
+      },
+      "color": "#ffffffb8",
+      "depth": 9,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "*Perhitungan ini adalah simulasi awal untuk Rumah luas 75–100 m² (2 Lantai). Nilai akhir ditentukan setelah survei lokasi dan penyusunan RAB resmi."
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 30,
+        "y": 2743
+      },
+      "color": "#1b1f12",
+      "depth": 10,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 30,
+        "y": 2776
+      },
+      "color": "#1b1f12",
+      "depth": 10,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 30,
+        "y": 2810
+      },
+      "color": "#1b1f12",
+      "depth": 10,
+      "font": "14px 600",
+      "tag": "svg"
+    },
+    {
+      "background": "#f6f3ec",
+      "box": {
+        "h": 611,
+        "w": 724,
+        "x": 671,
+        "y": 2325
+      },
+      "class": "calc-form-card",
+      "color": "#4b4b4b",
+      "depth": 7,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "form"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 45,
+        "w": 317,
+        "x": 708,
+        "y": 2389
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-name",
+      "name": "",
+      "placeholder": "Contoh: Budi Santoso",
+      "tag": "input",
+      "type": "text"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 45,
+        "w": 317,
+        "x": 1041,
+        "y": 2389
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-wa",
+      "name": "",
+      "placeholder": "Contoh: 0812xxxxxxxx",
+      "tag": "input",
+      "type": "tel"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 46,
+        "w": 317,
+        "x": 708,
+        "y": 2478
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-loc",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Jakarta Jakarta Selatan Bogor Depok Tangerang Tangerang Selatan Bekasi Karawang Bandung Cimahi Lainnya",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 46,
+        "w": 317,
+        "x": 1041,
+        "y": 2478
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-svc",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Jasa Bangun Jasa Renovasi Jasa Design Arsitek",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 46,
+        "w": 317,
+        "x": 708,
+        "y": 2567
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-type",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Rumah Kantor Kontrakan Kost Ruko",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 46,
+        "w": 317,
+        "x": 1041,
+        "y": 2567
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-design",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "Belum Ada Sudah Ada",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 46,
+        "w": 317,
+        "x": 708,
+        "y": 2657
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-area",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "10–30 m² 30–50 m² 50–75 m² 75–100 m² 100–150 m² 150–200 m² 250–300 m² 300–500 m² 500–1000 m²",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 46,
+        "w": 317,
+        "x": 1041,
+        "y": 2657
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 10,
+      "font": "14px 400",
+      "id": "calc-floors",
+      "name": "",
+      "placeholder": "",
+      "tag": "select",
+      "text": "1 Lantai 2 Lantai 3 Lantai 4 Lantai 5 Lantai",
+      "type": "select-one"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 83,
+        "w": 650,
+        "x": 708,
+        "y": 2746
+      },
+      "class": "form-control",
+      "color": "#000000",
+      "depth": 9,
+      "font": "14px 400",
+      "id": "calc-notes",
+      "name": "",
+      "placeholder": "Ceritakan konsep rumah, jumlah kamar, atau target waktu pengerjaan...",
+      "tag": "textarea",
+      "type": "textarea"
+    },
+    {
+      "background": "#d4a506",
+      "box": {
+        "h": 54,
+        "w": 650,
+        "x": 708,
+        "y": 2845
+      },
+      "class": "btn-gold",
+      "color": "#000000",
+      "depth": 8,
+      "font": "15px 700",
+      "tag": "button",
+      "text": "Hitung & Kirim via WhatsApp"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1322,
+        "y": 2863
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "background": "#101720",
+      "box": {
+        "h": 1030,
+        "w": 1425,
+        "x": 0,
+        "y": 3036
+      },
+      "class": "site-footer",
+      "color": "#ffffff",
+      "depth": 3,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 1030,
+        "w": 1425,
+        "x": 0,
+        "y": 3036
+      },
+      "color": "#ffffff",
+      "depth": 5,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#1e2226d9",
+      "box": {
+        "h": 170,
+        "w": 170,
+        "x": 628,
+        "y": 3180
+      },
+      "class": "footer-circle-cta",
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "16px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20mendapatkan%20konsultasi%20gratis.",
+      "tag": "a",
+      "text": "Dapatkan Konsultasi Gratis"
+    },
+    {
+      "box": {
+        "h": 96,
+        "w": 680,
+        "x": 373,
+        "y": 3378
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "font": "41.6px 700",
+      "tag": "h2",
+      "text": "Tanpa drama, hasil sesuai ekspektasi"
+    },
+    {
+      "box": {
+        "h": 59,
+        "w": 520,
+        "x": 453,
+        "y": 3484
+      },
+      "color": "#ffffffc7",
+      "depth": 6,
+      "font": "18px 400",
+      "tag": "p",
+      "text": "Kami menawarkan transparansi penuh agar rumah impian Anda selesai tepat waktu bersama MAZID KONTRAKTOR."
+    },
+    {
+      "box": {
+        "h": 53,
+        "w": 136,
+        "x": 30,
+        "y": 3664
+      },
+      "color": "#ffffff",
+      "depth": 7,
+      "font": "18px 400",
+      "href": "http://127.0.0.1:53721/",
+      "tag": "a",
+      "text": "MAZID KONTRAKTOR"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 44,
+        "x": 30,
+        "y": 3664
+      },
+      "color": "#ffffff",
+      "depth": 9,
+      "font": "18px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 102,
+        "w": 340,
+        "x": 30,
+        "y": 3733
+      },
+      "color": "#ffffffbf",
+      "depth": 7,
+      "font": "15px 400",
+      "tag": "p",
+      "text": "Mitra konstruksi tepercaya yang berdedikasi mewujudkan hunian, renovasi, dan bangunan komersial berkualitas tinggi bagi keluarga Indonesia."
+    },
+    {
+      "box": {
+        "h": 262,
+        "w": 249,
+        "x": 506,
+        "y": 3664
+      },
+      "color": "#ffffff",
+      "depth": 6,
+      "display": "block",
+      "font": "18px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 249,
+        "x": 506,
+        "y": 3664
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 7,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "MAIN MENU"
+    },
+    {
+      "box": {
+        "h": 228,
+        "w": 249,
+        "x": 506,
+        "y": 3698
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 58,
+        "x": 506,
+        "y": 3704
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/",
+      "tag": "a",
+      "text": "Beranda"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 93,
+        "x": 506,
+        "y": 3744
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/tentang-kami/",
+      "tag": "a",
+      "text": "Tentang Kami"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 96,
+        "x": 506,
+        "y": 3784
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "tag": "a",
+      "text": "Layanan Kami"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 64,
+        "x": 506,
+        "y": 3823
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/portofolio/",
+      "tag": "a",
+      "text": "Portofolio"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 29,
+        "x": 506,
+        "y": 3863
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/faq/",
+      "tag": "a",
+      "text": "FAQ"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 84,
+        "x": 506,
+        "y": 3903
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/admin/",
+      "tag": "a",
+      "text": "Panel Admin"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 249,
+        "x": 795,
+        "y": 3664
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 7,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "LAYANAN"
+    },
+    {
+      "box": {
+        "h": 188,
+        "w": 249,
+        "x": 795,
+        "y": 3698
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 103,
+        "x": 795,
+        "y": 3704
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "tag": "a",
+      "text": "Bangun Rumah"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 98,
+        "x": 795,
+        "y": 3744
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "tag": "a",
+      "text": "Design Arsitek"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 113,
+        "x": 795,
+        "y": 3784
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/layanan-kami/",
+      "tag": "a",
+      "text": "Renovasi Rumah"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 114,
+        "x": 795,
+        "y": 3823
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/portofolio/",
+      "tag": "a",
+      "text": "Portofolio Proyek"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 112,
+        "x": 795,
+        "y": 3863
+      },
+      "color": "#ffffff99",
+      "depth": 9,
+      "font": "15px 400",
+      "href": "http://127.0.0.1:53721/#kalkulator",
+      "tag": "a",
+      "text": "Kalkulator Harga"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 311,
+        "x": 1084,
+        "y": 3664
+      },
+      "class": "footer-heading",
+      "color": "#e4ed64",
+      "depth": 7,
+      "font": "14px 700",
+      "tag": "h3",
+      "text": "HUBUNGI KAMI"
+    },
+    {
+      "box": {
+        "h": 129,
+        "w": 311,
+        "x": 1084,
+        "y": 3698
+      },
+      "class": "footer-links",
+      "color": "#ffffff",
+      "depth": 7,
+      "display": "flex",
+      "flex": "column",
+      "font": "18px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 25,
+        "w": 101,
+        "x": 1084,
+        "y": 3699
+      },
+      "color": "#e4ed64",
+      "depth": 9,
+      "font": "15px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "085888888"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 3704
+      },
+      "color": "#e4ed64",
+      "depth": 10,
+      "font": "15px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 3742
+      },
+      "color": "#ffffffbf",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 3775
+      },
+      "color": "#ffffffbf",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 1084,
+        "y": 3808
+      },
+      "color": "#ffffffbf",
+      "depth": 9,
+      "font": "14px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 295,
+        "x": 30,
+        "y": 4002
+      },
+      "color": "#ffffff99",
+      "depth": 6,
+      "font": "13px 400",
+      "tag": "p",
+      "text": "© 2026 MAZID KONTRAKTOR. All Rights Reserved."
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 132,
+        "x": 1117,
+        "y": 4002
+      },
+      "color": "#ffffff99",
+      "depth": 7,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:53721/faq/",
+      "tag": "a",
+      "text": "Kebijakan & Ketentuan"
+    },
+    {
+      "box": {
+        "h": 21,
+        "w": 128,
+        "x": 1267,
+        "y": 4002
+      },
+      "color": "#ffffff99",
+      "depth": 7,
+      "font": "13px 400",
+      "href": "http://127.0.0.1:53721/admin/",
+      "tag": "a",
+      "text": "Kelola Proyek (Admin)"
+    },
+    {
+      "background": "#22c15e",
+      "box": {
+        "h": 49,
+        "w": 239,
+        "x": 1162,
+        "y": 1585
+      },
+      "class": "whatsapp-float",
+      "color": "#ffffff",
+      "depth": 3,
+      "font": "14px 700",
+      "href": "https://wa.me/6285888888?text=Halo%20MAZID%20KONTRAKTOR%2C%20saya%20ingin%20berkonsultasi%20seputar%20jasa%20bangun%20%2F%20renovasi%20rumah.",
+      "tag": "a",
+      "text": "Konsultasi Via WhatsApp"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 19,
+        "x": 1184,
+        "y": 1600
+      },
+      "color": "#ffffff",
+      "depth": 4,
+      "font": "14px 700",
+      "tag": "svg"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 4066,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "MAZID KONTRAKTOR Beranda Tentang Kami Layanan Kami Portofolio FAQ Admin Layanan Konsultasi: 085888888 Layanan Kami Home • Layanan Kami MAZID KONTRAKTOR Solusi Konstruksi Lengkap dari Konsep hingga Serah Terima Kami melayani pembangunan rumah tinggal baru, desain arsitektur menyeluruh, serta renovasi sebagian maupun total dengan standar kerja profesional dan biaya transparan. 01 / Konstruksi Bangun Rumah Wujudkan properti impian Anda mulai dari rumah tinggal, kostan, hingga area komersial. Tim ahli kami siap memberikan hasil konstruksi premium yang kokoh, estetis, dan selesai tepat waktu. Konsultasikan rencana proyek Anda sekarang! Perencanaan struktur & RAB transparan Laporan progres rutin harian & mingguan Supervisi tim teknis berpengalaman Garansi pemeliharaan pasca serah terima Konsultasi Bangun Rumah 02 / Perencanaan Design Arsitek Transformasikan visi Anda menjadi arsitektur nyata yang ikonik, modern, dan inovatif serta terencana dengan matang. Kami mengedepankan efisiensi ruang tanpa mengesampingkan keindahan desain sebagai solusi arsitektural berkelanjutan untuk masa depan Anda. Denah 2D tata ruang & gambar kerja lengkap Visualisasi 3D fasad & interior realistis Perhitungan struktur & utilitas MEP Revisi terarah hingga desain siap bangun Konsultasi Design Arsitek 03 / Transformasi Renovasi Rumah Ubah hunian lama menjadi ruang hidup baru yang fungsional dan penuh estetika. Kami menghadirkan solusi cerdas dengan kualitas material unggul dan pengerjaan yang mendetail demi kenyamanan keluarga Anda. Renovasi sebagian maupun total 1–3 lantai Peninggian lantai, atap baja ringan & fasad Penataan ulang dapur, kamar & ruang keluarga Penjadwalan kerja rapi & ramah lingkungan Konsultasi Renovasi Rumah TAHAPAN KERJA Alur Pengerjaan Terstruktur 1 Konsultasi Anda dapat berkonsultasi bersama tim kami melalui layanan online ataupun offline. 2 Survei Gratis Anda membuat janji bersama kami untuk pelaksanaan kegiatan survei dan pengukuran lokasi. 3 Design / RAB Kami menyusun perencanaan gambar kerja dan Rencana Anggaran Biaya secara transparan. 4 Perjanjian Pada tahap ini klien dan tim kami bersepakat untuk berkerjasama melalui SPK resmi. 5 Pelaksanaan Tim memulai pelaksanaan kerja sesuai SPK dan jadwal hingga serah terima kunci dan garansi. KALKULATOR HARGA Kalkulator Konstruksi Hitung gambaran awal kebutuhan biaya bangun, renovasi, atau desain arsitek Anda secara cepat, lalu diskusikan rincian RAB bersama tim ahli MAZID KONTRAKTOR. ESTIMASI INDIKATIF (JASA BANGUN) Rp 437.400.000 – Rp 631.800.000 *Perhitungan ini adalah simulasi awal untuk Rumah luas 75–100 m² (2 Lantai). Nilai akhir ditentukan setelah survei lokasi dan penyusunan RAB resmi. Gratis konsultasi awal via WhatsApp 085888888 Tanpa biaya survei untuk wilayah cakupan layanan Rincian RAB transparan per item pekerjaan Nama Anda * No WhatsApp * Lokasi Proyek * Jakarta Jakarta Selatan Bogor Depok Tangerang Tangerang Selatan Bekasi Karawang Bandung Cimahi Lainnya Layanan Dibutuhkan * Jasa Bangun Jasa Renovasi Jasa Design Arsitek Jenis Bangunan * Rumah Kantor Kontrakan Kost Ruko Sudah Memiliki Desain? Belum Ada Sudah Ada Luas Total (P × L) 10–30 m² 30–50 m² 50–75 m² 75–100 m² 100–150 m² 150–200 m² 250–300 m² 300–500 m² 500–1000 m² Jumlah Lantai 1 Lantai 2 Lantai 3 Lantai 4 Lantai 5 Lantai Tuliskan Keinginan Anda Hitung & Kirim via WhatsApp Dapatkan Konsultasi Gratis Tanpa drama, hasil sesuai ekspektasi Kami menawarkan transparansi penuh agar rumah impian Anda selesai tepat waktu bersama MAZID KONTRAKTOR. MAZID KONTRAKTOR Mitra konstruksi tepercaya yang berdedikasi mewujudkan hunian, renovasi, dan bangunan komersial berkualitas tinggi bagi keluarga Indonesia. MAIN MENU Beranda Tentang Kami Layanan Kami Portofolio FAQ Panel Admin LAYANAN Bangun Rumah Design Arsitek Renovasi Rumah Portofolio Proyek Kalkulator Harga HUBUNGI KAMI 085888888 halo@mazidkontraktor.id Jabodetabek & Bandung, Indonesia Senin – Sabtu, 08.00 – 17.00 WIB © 2026 MAZID KONTRAKTOR. All Rights Reserved. Kebijakan & Ketentuan Kelola Proyek (Admin) Konsultasi Via WhatsApp",
+  "title": "Layanan Kami — MAZID KONTRAKTOR",
+  "unreadable_stylesheets": 2,
+  "url": "http://127.0.0.1:53721/layanan-kami/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}
