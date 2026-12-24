@@ -47,16 +47,7 @@ export default function PortofolioPage() {
                 <h2 style={{ fontSize: 'clamp(1.6rem, 2.6vw, 2.2rem)' }}>
                   Hasil Karya Kami ({filtered.length} Proyek)
                 </h2>
-                <p style={{ color: '#8a8a8a', fontSize: 15, marginTop: 4 }}>
-                  Data proyek tersinkron otomatis dengan Panel Admin MAZID KONTRAKTOR.
-                </p>
               </div>
-              <a href="/admin/" className="btn-gold">
-                <span>Tambah Proyek Baru</span>
-                <span className="btn-icon-circle">
-                  <Plus size={18} />
-                </span>
-              </a>
             </div>
 
             <div className="filter-bar">
@@ -94,15 +85,9 @@ export default function PortofolioPage() {
                 }}
               >
                 <h3 style={{ fontSize: 22, marginBottom: 8 }}>Belum ada proyek yang cocok</h3>
-                <p style={{ color: '#4b4b4b', marginBottom: 20 }}>
-                  Coba ubah filter pencarian atau tambahkan proyek baru lewat Panel Admin.
+                <p style={{ color: '#4b4b4b' }}>
+                  Coba ubah filter pencarian atau kata kunci lainnya.
                 </p>
-                <a href="/admin/" className="btn-dark">
-                  <span>Buka Panel Admin</span>
-                  <span className="btn-icon-circle">
-                    <Plus size={16} />
-                  </span>
-                </a>
               </div>
             ) : (
               <div className="portfolio-list">

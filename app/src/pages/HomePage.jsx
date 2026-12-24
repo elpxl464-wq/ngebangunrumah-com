@@ -243,10 +243,6 @@ export default function HomePage() {
                 <span className="section-badge">Portofolio Proyek</span>
                 <h2 className="section-heading">Jelajahi Bukti Kerja Tanpa Drama</h2>
               </div>
-              <a href="/admin/" className="btn-outline-pill">
-                <Plus size={16} />
-                Tambah Proyek via Admin
-              </a>
             </div>
 
             <div className="portfolio-grid-home">

@@ -4,7 +4,6 @@ import {
   X,
   Phone,
   MessageCircle,
-  LayoutDashboard,
   ChevronRight,
   MapPin,
   Clock,
@@ -42,13 +41,6 @@ export function Header({ activePath = '/' }) {
                   </a>
                 );
               })}
-              <a
-                href="/admin/"
-                className={`nav-link nav-link-admin ${activePath === '/admin/' ? 'active' : ''}`}
-              >
-                <LayoutDashboard size={14} />
-                Admin
-              </a>
             </nav>
           </div>
 
@@ -115,18 +107,6 @@ export function Header({ activePath = '/' }) {
                   </a>
                 );
               })}
-              <a
-                href="/admin/"
-                className={`mobile-drawer-link ${activePath === '/admin/' ? 'active' : ''}`}
-                style={{ background: '#e4ed64', marginTop: 8 }}
-                onClick={() => setMenuOpen(false)}
-              >
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                  <LayoutDashboard size={18} />
-                  Panel Admin Proyek
-                </span>
-                <ChevronRight size={18} />
-              </a>
             </div>
 
             <div style={{ marginTop: 'auto', paddingTop: 20, borderTop: '1px solid #e0e0e0' }}>
@@ -205,9 +185,6 @@ export function Footer() {
                     <a href={item.href}>{item.label}</a>
                   </li>
                 ))}
-                <li>
-                  <a href="/admin/">Panel Admin</a>
-                </li>
               </ul>
             </nav>
 
@@ -256,7 +233,6 @@ export function Footer() {
             <p>{BRAND.copyright}</p>
             <div style={{ display: 'flex', gap: 18 }}>
               <a href="/faq/">Kebijakan & Ketentuan</a>
-              <a href="/admin/">Kelola Proyek (Admin)</a>
             </div>
           </div>
       </div>
