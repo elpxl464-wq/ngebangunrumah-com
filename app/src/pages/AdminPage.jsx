@@ -27,9 +27,23 @@ import {
   updateProject,
   useProjects,
 } from '../data/projectsStore';
+import {
+  addTestimonial,
+  deleteTestimonial,
+  resetTestimonials,
+  updateTestimonial,
+  useTestimonials,
+} from '../data/testimonialsStore';
 
 const ADMIN_SESSION_KEY = 'mazid_admin_logged_in';
 const DEFAULT_PIN = 'admin123';
+
+const EMPTY_TESTIMONIAL_FORM = {
+  name: '',
+  role: '',
+  quote: '',
+  rating: 5,
+};
 
 const EMPTY_FORM = {
   title: '',
@@ -49,6 +63,7 @@ const EMPTY_FORM = {
 
 export default function AdminPage() {
   const projects = useProjects();
+  const testimonials = useTestimonials();
   const [authed, setAuthed] = useState(() => {
     try {
       return window.sessionStorage.getItem(ADMIN_SESSION_KEY) === '1';
@@ -61,11 +76,62 @@ export default function AdminPage() {
 
   const [form, setForm] = useState(EMPTY_FORM);
   const [editingId, setEditingId] = useState(null);
+  const [testiForm, setTestiForm] = useState(EMPTY_TESTIMONIAL_FORM);
+  const [editingTestiId, setEditingTestiId] = useState(null);
   const [search, setSearch] = useState('');
   const [toast, setToast] = useState('');
   const [uploading, setUploading] = useState(false);
   const fileInputRef = useRef(null);
   const importInputRef = useRef(null);
+
+  const handleTestiSubmit = (e) => {
+    e.preventDefault();
+    if (!testiForm.name.trim() || !testiForm.quote.trim()) {
+      showToast('Nama pelanggan dan isi testimoni wajib diisi.');
+      return;
+    }
+    try {
+      if (editingTestiId) {
+        updateTestimonial(editingTestiId, testiForm);
+        showToast('Testimoni berhasil diperbarui di Beranda.');
+      } else {
+        addTestimonial(testiForm);
+        showToast('Testimoni baru berhasil ditambahkan ke Beranda.');
+      }
+      setTestiForm(EMPTY_TESTIMONIAL_FORM);
+      setEditingTestiId(null);
+    } catch (err) {
+      showToast(err.message || 'Gagal menyimpan testimoni.');
+    }
+  };
+
+  const startEditTesti = (item) => {
+    setEditingTestiId(item.id);
+    setTestiForm({
+      name: item.name || '',
+      role: item.role || '',
+      quote: item.quote || '',
+      rating: item.rating || 5,
+    });
+  };
+
+  const handleDeleteTesti = (item) => {
+    if (!window.confirm(`Hapus testimoni dari "${item.name}"?`)) return;
+    deleteTestimonial(item.id);
+    if (editingTestiId === item.id) {
+      setEditingTestiId(null);
+      setTestiForm(EMPTY_TESTIMONIAL_FORM);
+    }
+    showToast('Testimoni berhasil dihapus.');
+  };
+
+  const handleResetTesti = () => {
+    if (!window.confirm('Kembalikan daftar testimoni Beranda ke data awal?')) return;
+    resetTestimonials();
+    setEditingTestiId(null);
+    setTestiForm(EMPTY_TESTIMONIAL_FORM);
+    showToast('Testimoni Beranda dikembalikan ke data awal.');
+  };
 
   const showToast = (message) => {
     setToast(message);
@@ -724,6 +790,168 @@ export default function AdminPage() {
                                   className="admin-icon-btn danger"
                                   title="Hapus proyek"
                                   onClick={() => handleDelete(project)}
+                                >
+                                  <Trash2 size={15} />
+                                </button>
+                              </div>
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              </div>
+
+              {/* KELOLA TESTIMONI BERANDA */}
+              <div className="admin-layout" style={{ marginTop: 28 }}>
+                <section className="admin-panel-card">
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 18 }}>
+                    <div>
+                      <h2 style={{ fontSize: 22 }}>
+                        {editingTestiId ? 'Edit Testimoni Beranda' : 'Tambah Testimoni Beranda'}
+                      </h2>
+                      <p style={{ fontSize: 13, color: '#8a8a8a', marginTop: 4 }}>
+                        Otomatis tampil di bagian “Cerita Mereka Tentang Kami” pada halaman utama.
+                      </p>
+                    </div>
+                    {editingTestiId && (
+                      <button
+                        type="button"
+                        className="btn-outline-pill"
+                        style={{ padding: '6px 14px', fontSize: 13 }}
+                        onClick={() => {
+                          setEditingTestiId(null);
+                          setTestiForm(EMPTY_TESTIMONIAL_FORM);
+                        }}
+                      >
+                        Batal Edit
+                      </button>
+                    )}
+                  </div>
+
+                  <form onSubmit={handleTestiSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+                    <div className="form-group">
+                      <label className="form-label" htmlFor="testi-name">Nama Pelanggan *</label>
+                      <input
+                        id="testi-name"
+                        type="text"
+                        className="form-input"
+                        placeholder="Contoh: Bapak Ahmad S."
+                        value={testiForm.name}
+                        onChange={(e) => setTestiForm((prev) => ({ ...prev, name: e.target.value }))}
+                        required
+                      />
+                    </div>
+
+                    <div className="form-group">
+                      <label className="form-label" htmlFor="testi-role">Keterangan / Lokasi</label>
+                      <input
+                        id="testi-role"
+                        type="text"
+                        className="form-input"
+                        placeholder="Contoh: Bangun Rumah • Bogor"
+                        value={testiForm.role}
+                        onChange={(e) => setTestiForm((prev) => ({ ...prev, role: e.target.value }))}
+                      />
+                    </div>
+
+                    <div className="form-group">
+                      <label className="form-label" htmlFor="testi-rating">Rating Bintang</label>
+                      <select
+                        id="testi-rating"
+                        className="form-select"
+                        value={testiForm.rating}
+                        onChange={(e) => setTestiForm((prev) => ({ ...prev, rating: Number(e.target.value) }))}
+                      >
+                        <option value={5}>5 Bintang</option>
+                        <option value={4}>4 Bintang</option>
+                        <option value={3}>3 Bintang</option>
+                      </select>
+                    </div>
+
+                    <div className="form-group">
+                      <label className="form-label" htmlFor="testi-quote">Isi Testimoni *</label>
+                      <textarea
+                        id="testi-quote"
+                        className="form-textarea"
+                        rows={4}
+                        placeholder="Tulis pengalaman pelanggan..."
+                        value={testiForm.quote}
+                        onChange={(e) => setTestiForm((prev) => ({ ...prev, quote: e.target.value }))}
+                        required
+                      />
+                    </div>
+
+                    <button type="submit" className="btn-gold" style={{ width: '100%', justifyContent: 'space-between', marginTop: 4 }}>
+                      <span>{editingTestiId ? 'Simpan Perubahan Testimoni' : 'Tambahkan Testimoni'}</span>
+                      <span className="btn-icon-circle">
+                        <Plus size={18} />
+                      </span>
+                    </button>
+                  </form>
+                </section>
+
+                <section className="admin-panel-card">
+                  <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 12, marginBottom: 18 }}>
+                    <div>
+                      <h2 style={{ fontSize: 22 }}>Daftar Testimoni Beranda ({testimonials.length})</h2>
+                      <p style={{ fontSize: 13, color: '#8a8a8a', marginTop: 4 }}>
+                        Kelola testimoni yang ditampilkan di web utama.
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      className="btn-outline-pill"
+                      style={{ padding: '8px 16px', fontSize: 13 }}
+                      onClick={handleResetTesti}
+                    >
+                      <RotateCcw size={14} />
+                      Reset Testimoni
+                    </button>
+                  </div>
+
+                  <div className="admin-table-wrap">
+                    <table className="admin-table">
+                      <thead>
+                        <tr>
+                          <th>Pelanggan</th>
+                          <th>Testimoni</th>
+                          <th>Rating</th>
+                          <th>Aksi</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {testimonials.map((item) => (
+                          <tr key={item.id}>
+                            <td>
+                              <div style={{ fontWeight: 700, color: '#000' }}>{item.name}</div>
+                              <div style={{ fontSize: 12, color: '#8a8a8a', marginTop: 2 }}>{item.role}</div>
+                            </td>
+                            <td style={{ maxWidth: 320, fontSize: 13, color: '#4b4b4b' }}>
+                              “{item.quote}”
+                            </td>
+                            <td>
+                              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontWeight: 700, fontSize: 13 }}>
+                                <Star size={14} fill="#dfad06" color="#dfad06" />
+                                {item.rating || 5}
+                              </span>
+                            </td>
+                            <td>
+                              <div style={{ display: 'flex', gap: 6 }}>
+                                <button
+                                  type="button"
+                                  className="admin-icon-btn"
+                                  title="Edit testimoni"
+                                  onClick={() => startEditTesti(item)}
+                                >
+                                  <Pencil size={15} />
+                                </button>
+                                <button
+                                  type="button"
+                                  className="admin-icon-btn danger"
+                                  title="Hapus testimoni"
+                                  onClick={() => handleDeleteTesti(item)}
                                 >
                                   <Trash2 size={15} />
                                 </button>

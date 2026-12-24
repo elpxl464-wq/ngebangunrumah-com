@@ -9,7 +9,6 @@ import {
   HardHat,
   Star,
   Check,
-  Plus,
 } from 'lucide-react';
 import { Header, Footer, WhatsAppFloat } from '../components/SiteChrome';
 import { ArchVisual, ProjectMedia } from '../components/ArchVisual';
@@ -21,16 +20,17 @@ import {
   CONCERNS,
   ADVANTAGES,
   PROCESS_STEPS,
-  TESTIMONIALS,
   PARTNERS,
   waLink,
 } from '../data/siteData';
 import { useProjects } from '../data/projectsStore';
+import { useTestimonials } from '../data/testimonialsStore';
 
 const CONCERN_ICONS = [AlertTriangle, Wallet, Boxes, HardHat];
 
 export default function HomePage() {
   const projects = useProjects();
+  const testimonials = useTestimonials();
   const [selectedProject, setSelectedProject] = useState(null);
 
   const featured = projects.filter((p) => p.featured);
@@ -243,6 +243,10 @@ export default function HomePage() {
                 <span className="section-badge">Portofolio Proyek</span>
                 <h2 className="section-heading">Jelajahi Bukti Kerja Tanpa Drama</h2>
               </div>
+              <a href="/admin/" className="btn-outline-pill">
+                <Plus size={16} />
+                Tambah Proyek via Admin
+              </a>
             </div>
 
             <div className="portfolio-grid-home">
@@ -305,11 +309,11 @@ export default function HomePage() {
             </div>
 
             <div className="testimonials-grid">
-              {TESTIMONIALS.map((item) => (
-                <article key={item.name} className="testimonial-card">
+              {testimonials.map((item) => (
+                <article key={item.id || item.name} className="testimonial-card">
                   <div>
                     <div className="testimonial-stars" style={{ marginBottom: 14 }}>
-                      {Array.from({ length: 5 }).map((_, i) => (
+                      {Array.from({ length: item.rating || 5 }).map((_, i) => (
                         <Star key={i} size={15} fill="#dfad06" color="#dfad06" />
                       ))}
                     </div>
