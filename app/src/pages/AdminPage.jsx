@@ -138,17 +138,45 @@ export default function AdminPage() {
     window.setTimeout(() => setToast(''), 3200);
   };
 
-  const handleLogin = (e) => {
+  const handleLogin = async (e) => {
     e.preventDefault();
-    if (pinInput.trim() === DEFAULT_PIN) {
+    const enteredPin = pinInput.trim();
+    let verified = false;
+    let apiAvailable = false;
+
+    try {
+      const res = await fetch('/api/auth/verify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pin: enteredPin }),
+      });
+      const ct = res.headers.get('content-type') || '';
+      if (ct.includes('application/json')) {
+        apiAvailable = true;
+        verified = res.ok;
+      }
+    } catch {
+      apiAvailable = false;
+    }
+
+    if (!apiAvailable) {
+      verified = enteredPin === DEFAULT_PIN;
+    }
+
+    if (verified) {
       setAuthed(true);
       setLoginError('');
       try {
         window.sessionStorage.setItem(ADMIN_SESSION_KEY, '1');
+        window.sessionStorage.setItem('mazid_admin_pin', enteredPin);
       } catch {
         // ignore storage errors
       }
-      showToast('Berhasil masuk ke Panel Admin MAZID KONTRAKTOR.');
+      showToast(
+        apiAvailable
+          ? 'Berhasil masuk. Perubahan tersinkron otomatis ke Cloudflare.'
+          : 'Berhasil masuk ke Panel Admin MAZID KONTRAKTOR.'
+      );
     } else {
       setLoginError('Password salah. Gunakan password demo: admin123');
     }
@@ -159,6 +187,7 @@ export default function AdminPage() {
     setPinInput('');
     try {
       window.sessionStorage.removeItem(ADMIN_SESSION_KEY);
+      window.sessionStorage.removeItem('mazid_admin_pin');
     } catch {
       // ignore
     }

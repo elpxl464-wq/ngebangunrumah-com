@@ -37,6 +37,55 @@ export function saveTestimonials(list) {
     throw new Error('Kapasitas penyimpanan browser penuh.');
   }
   window.dispatchEvent(new CustomEvent(EVENT_NAME, { detail: list }));
+  syncTestimonialsToCloud(list);
+}
+
+function getStoredAdminPin() {
+  try {
+    return window.sessionStorage.getItem('mazid_admin_pin') || '';
+  } catch {
+    return '';
+  }
+}
+
+export async function syncTestimonialsToCloud(list) {
+  const pin = getStoredAdminPin();
+  if (!pin) return false;
+  try {
+    const res = await fetch('/api/testimonials', {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Admin-Pin': pin,
+      },
+      body: JSON.stringify({ items: list }),
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
+
+export async function fetchTestimonialsFromCloud() {
+  try {
+    const res = await fetch('/api/testimonials', { cache: 'no-store' });
+    if (!res.ok) return null;
+    const ct = res.headers.get('content-type') || '';
+    if (!ct.includes('application/json')) return null;
+    const data = await res.json();
+    if (data && Array.isArray(data.items)) {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data.items));
+      } catch {
+        // ignore storage quota errors
+      }
+      window.dispatchEvent(new CustomEvent(EVENT_NAME, { detail: data.items }));
+      return data.items;
+    }
+    return null;
+  } catch {
+    return null;
+  }
 }
 
 export function addTestimonial(data) {
@@ -101,6 +150,7 @@ export function useTestimonials() {
 
     window.addEventListener(EVENT_NAME, handleCustom);
     window.addEventListener('storage', handleStorage);
+    fetchTestimonialsFromCloud();
     return () => {
       window.removeEventListener(EVENT_NAME, handleCustom);
       window.removeEventListener('storage', handleStorage);

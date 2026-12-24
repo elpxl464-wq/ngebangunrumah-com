@@ -1,0 +1,21 @@
+{
+  "name": "ngebangunrumah-com",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-24",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "app/dist",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "CONTENT_KV",
+      "id": "10115e2d61f240049c2eb9529e15f4f2"
+    }
+  ]
+}

@@ -133,6 +133,55 @@ export function saveProjects(list) {
     throw new Error('Kapasitas penyimpanan browser penuh. Gunakan gambar beresolusi lebih kecil atau tautan URL.');
   }
   window.dispatchEvent(new CustomEvent(EVENT_NAME, { detail: list }));
+  syncProjectsToCloud(list);
+}
+
+function getStoredAdminPin() {
+  try {
+    return window.sessionStorage.getItem('mazid_admin_pin') || '';
+  } catch {
+    return '';
+  }
+}
+
+export async function syncProjectsToCloud(list) {
+  const pin = getStoredAdminPin();
+  if (!pin) return false;
+  try {
+    const res = await fetch('/api/projects', {
+      method: 'PUT',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Admin-Pin': pin,
+      },
+      body: JSON.stringify({ items: list }),
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
+
+export async function fetchProjectsFromCloud() {
+  try {
+    const res = await fetch('/api/projects', { cache: 'no-store' });
+    if (!res.ok) return null;
+    const ct = res.headers.get('content-type') || '';
+    if (!ct.includes('application/json')) return null;
+    const data = await res.json();
+    if (data && Array.isArray(data.items)) {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data.items));
+      } catch {
+        // ignore storage quota errors
+      }
+      window.dispatchEvent(new CustomEvent(EVENT_NAME, { detail: data.items }));
+      return data.items;
+    }
+    return null;
+  } catch {
+    return null;
+  }
 }
 
 export function addProject(data) {
@@ -185,6 +234,7 @@ export function useProjects() {
     const sync = () => setProjects(loadProjects());
     window.addEventListener(EVENT_NAME, sync);
     window.addEventListener('storage', sync);
+    fetchProjectsFromCloud();
     return () => {
       window.removeEventListener(EVENT_NAME, sync);
       window.removeEventListener('storage', sync);
